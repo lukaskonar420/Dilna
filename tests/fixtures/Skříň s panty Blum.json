@@ -1,0 +1,3285 @@
+{
+  "schema": "dilna.production/1",
+  "name": "Skříň s panty Blum",
+  "units": "mm",
+  "parts": [
+    {
+      "id": "V001-D001",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Levý bok",
+      "group": "Korpus",
+      "key": "Levy_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 1,
+      "grain": "z",
+      "rotate": false,
+      "x": 882,
+      "y": 6,
+      "z": 80,
+      "w": 18,
+      "d": 506,
+      "h": 1700,
+      "angle": 0,
+      "final": {
+        "w": 18,
+        "d": 506,
+        "h": 1700
+      },
+      "core": {
+        "w": 18,
+        "d": 505,
+        "h": 1700
+      },
+      "rough": {
+        "w": 18,
+        "d": 505,
+        "h": 1700
+      },
+      "thicknessAxis": "x",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 1700,
+          "length": 1730
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "c22ed80f-cbac-4307-a8a1-9345f0392c33",
+          "mate": "Dno_0",
+          "fitting": 0,
+          "id": "j:c22ed80f-cbac-4307-a8a1-9345f0392c33:Dno_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "c22ed80f-cbac-4307-a8a1-9345f0392c33",
+          "mate": "Dno_0",
+          "fitting": 0,
+          "id": "j:c22ed80f-cbac-4307-a8a1-9345f0392c33:Dno_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 444,
+          "v": 9,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "5884aec0-50e4-4faf-9079-33cadc7401d7",
+          "mate": "Horni_0",
+          "fitting": 1,
+          "id": "j:5884aec0-50e4-4faf-9079-33cadc7401d7:Horni_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 62,
+          "v": 1691,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "5884aec0-50e4-4faf-9079-33cadc7401d7",
+          "mate": "Horni_0",
+          "fitting": 1,
+          "id": "j:5884aec0-50e4-4faf-9079-33cadc7401d7:Horni_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 444,
+          "v": 1691,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "2f62089d-cce4-437f-b116-26f465e3b384",
+          "mate": "Police_0",
+          "fitting": 2,
+          "id": "j:2f62089d-cce4-437f-b116-26f465e3b384:Police_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 56,
+          "v": 556.91666667,
+          "diameter": 5,
+          "depth": 9,
+          "through": false
+        },
+        {
+          "jointId": "2f62089d-cce4-437f-b116-26f465e3b384",
+          "mate": "Police_0",
+          "fitting": 2,
+          "id": "j:2f62089d-cce4-437f-b116-26f465e3b384:Police_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 438,
+          "v": 556.91666667,
+          "diameter": 5,
+          "depth": 9,
+          "through": false
+        },
+        {
+          "jointId": "2f62089d-cce4-437f-b116-26f465e3b384",
+          "mate": "Police_1",
+          "fitting": 3,
+          "id": "j:2f62089d-cce4-437f-b116-26f465e3b384:Police_1:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 56,
+          "v": 1117.58333333,
+          "diameter": 5,
+          "depth": 9,
+          "through": false
+        },
+        {
+          "jointId": "2f62089d-cce4-437f-b116-26f465e3b384",
+          "mate": "Police_1",
+          "fitting": 3,
+          "id": "j:2f62089d-cce4-437f-b116-26f465e3b384:Police_1:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 438,
+          "v": 1117.58333333,
+          "diameter": 5,
+          "depth": 9,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Dvere_0",
+          "fitting": 4,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Dvere_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 469,
+          "v": 105.5,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Dvere_0",
+          "fitting": 4,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Dvere_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 469,
+          "v": 137.5,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Dvere_0",
+          "fitting": 4,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Dvere_0:2",
+          "kind": "drill",
+          "face": "x-",
+          "u": 469,
+          "v": 834,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Dvere_0",
+          "fitting": 4,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Dvere_0:3",
+          "kind": "drill",
+          "face": "x-",
+          "u": 469,
+          "v": 866,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Dvere_0",
+          "fitting": 4,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Dvere_0:4",
+          "kind": "drill",
+          "face": "x-",
+          "u": 469,
+          "v": 1562.5,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Dvere_0",
+          "fitting": 4,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Dvere_0:5",
+          "kind": "drill",
+          "face": "x-",
+          "u": 469,
+          "v": 1594.5,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        }
+      ],
+      "hardware": [
+        {
+          "id": "j:c22ed80f-cbac-4307-a8a1-9345f0392c33:Dno_0:Levy_0",
+          "jointId": "c22ed80f-cbac-4307-a8a1-9345f0392c33",
+          "mate": "Dno_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:5884aec0-50e4-4faf-9079-33cadc7401d7:Horni_0:Levy_0",
+          "jointId": "5884aec0-50e4-4faf-9079-33cadc7401d7",
+          "mate": "Horni_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:2f62089d-cce4-437f-b116-26f465e3b384:Police_0:Levy_0",
+          "jointId": "2f62089d-cce4-437f-b116-26f465e3b384",
+          "mate": "Police_0",
+          "name": "Podpěrka s osazením Ø5",
+          "code": "16181",
+          "manufacturer": "Hettich",
+          "type": "shelf",
+          "category": "hardware",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:2f62089d-cce4-437f-b116-26f465e3b384:Police_1:Levy_0",
+          "jointId": "2f62089d-cce4-437f-b116-26f465e3b384",
+          "mate": "Police_1",
+          "name": "Podpěrka s osazením Ø5",
+          "code": "16181",
+          "manufacturer": "Hettich",
+          "type": "shelf",
+          "category": "hardware",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Dvere_0:Levy_0",
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Dvere_0",
+          "name": "Křížová podložka CLIP 0 mm",
+          "code": "173H7100",
+          "manufacturer": "Blum",
+          "type": "plate",
+          "category": "hardware",
+          "count": 3,
+          "unit": "ks"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "V001-D002",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Pravý bok",
+      "group": "Korpus",
+      "key": "Pravy_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 1,
+      "grain": "z",
+      "rotate": false,
+      "x": 0,
+      "y": 6,
+      "z": 80,
+      "w": 18,
+      "d": 506,
+      "h": 1700,
+      "angle": 0,
+      "final": {
+        "w": 18,
+        "d": 506,
+        "h": 1700
+      },
+      "core": {
+        "w": 18,
+        "d": 505,
+        "h": 1700
+      },
+      "rough": {
+        "w": 18,
+        "d": 505,
+        "h": 1700
+      },
+      "thicknessAxis": "x",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 1700,
+          "length": 1730
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "5d2964cc-8d07-4c92-96c5-f13f7ce6ef86",
+          "mate": "Dno_0",
+          "fitting": 0,
+          "id": "j:5d2964cc-8d07-4c92-96c5-f13f7ce6ef86:Dno_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "5d2964cc-8d07-4c92-96c5-f13f7ce6ef86",
+          "mate": "Dno_0",
+          "fitting": 0,
+          "id": "j:5d2964cc-8d07-4c92-96c5-f13f7ce6ef86:Dno_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 444,
+          "v": 9,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "e92b3c96-5444-42b4-a3ab-5814676d82b8",
+          "mate": "Horni_0",
+          "fitting": 1,
+          "id": "j:e92b3c96-5444-42b4-a3ab-5814676d82b8:Horni_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 62,
+          "v": 1691,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "e92b3c96-5444-42b4-a3ab-5814676d82b8",
+          "mate": "Horni_0",
+          "fitting": 1,
+          "id": "j:e92b3c96-5444-42b4-a3ab-5814676d82b8:Horni_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 444,
+          "v": 1691,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "32532dd2-6068-424c-b5cb-0b51b279f61b",
+          "mate": "Police_0",
+          "fitting": 2,
+          "id": "j:32532dd2-6068-424c-b5cb-0b51b279f61b:Police_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 56,
+          "v": 556.91666667,
+          "diameter": 5,
+          "depth": 9,
+          "through": false
+        },
+        {
+          "jointId": "32532dd2-6068-424c-b5cb-0b51b279f61b",
+          "mate": "Police_0",
+          "fitting": 2,
+          "id": "j:32532dd2-6068-424c-b5cb-0b51b279f61b:Police_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 438,
+          "v": 556.91666667,
+          "diameter": 5,
+          "depth": 9,
+          "through": false
+        },
+        {
+          "jointId": "32532dd2-6068-424c-b5cb-0b51b279f61b",
+          "mate": "Police_1",
+          "fitting": 3,
+          "id": "j:32532dd2-6068-424c-b5cb-0b51b279f61b:Police_1:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 56,
+          "v": 1117.58333333,
+          "diameter": 5,
+          "depth": 9,
+          "through": false
+        },
+        {
+          "jointId": "32532dd2-6068-424c-b5cb-0b51b279f61b",
+          "mate": "Police_1",
+          "fitting": 3,
+          "id": "j:32532dd2-6068-424c-b5cb-0b51b279f61b:Police_1:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 438,
+          "v": 1117.58333333,
+          "diameter": 5,
+          "depth": 9,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Dvere_1",
+          "fitting": 4,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Dvere_1:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 469,
+          "v": 105.5,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Dvere_1",
+          "fitting": 4,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Dvere_1:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 469,
+          "v": 137.5,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Dvere_1",
+          "fitting": 4,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Dvere_1:2",
+          "kind": "drill",
+          "face": "x+",
+          "u": 469,
+          "v": 834,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Dvere_1",
+          "fitting": 4,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Dvere_1:3",
+          "kind": "drill",
+          "face": "x+",
+          "u": 469,
+          "v": 866,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Dvere_1",
+          "fitting": 4,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Dvere_1:4",
+          "kind": "drill",
+          "face": "x+",
+          "u": 469,
+          "v": 1562.5,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Dvere_1",
+          "fitting": 4,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Dvere_1:5",
+          "kind": "drill",
+          "face": "x+",
+          "u": 469,
+          "v": 1594.5,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        }
+      ],
+      "hardware": [
+        {
+          "id": "j:5d2964cc-8d07-4c92-96c5-f13f7ce6ef86:Dno_0:Pravy_0",
+          "jointId": "5d2964cc-8d07-4c92-96c5-f13f7ce6ef86",
+          "mate": "Dno_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:e92b3c96-5444-42b4-a3ab-5814676d82b8:Horni_0:Pravy_0",
+          "jointId": "e92b3c96-5444-42b4-a3ab-5814676d82b8",
+          "mate": "Horni_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:32532dd2-6068-424c-b5cb-0b51b279f61b:Police_0:Pravy_0",
+          "jointId": "32532dd2-6068-424c-b5cb-0b51b279f61b",
+          "mate": "Police_0",
+          "name": "Podpěrka s osazením Ø5",
+          "code": "16181",
+          "manufacturer": "Hettich",
+          "type": "shelf",
+          "category": "hardware",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:32532dd2-6068-424c-b5cb-0b51b279f61b:Police_1:Pravy_0",
+          "jointId": "32532dd2-6068-424c-b5cb-0b51b279f61b",
+          "mate": "Police_1",
+          "name": "Podpěrka s osazením Ø5",
+          "code": "16181",
+          "manufacturer": "Hettich",
+          "type": "shelf",
+          "category": "hardware",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Dvere_1:Pravy_0",
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Dvere_1",
+          "name": "Křížová podložka CLIP 0 mm",
+          "code": "173H7100",
+          "manufacturer": "Blum",
+          "type": "plate",
+          "category": "hardware",
+          "count": 3,
+          "unit": "ks"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "V001-D003",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Dno",
+      "group": "Korpus",
+      "key": "Dno_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 1,
+      "grain": "x",
+      "rotate": false,
+      "x": 18,
+      "y": 6,
+      "z": 80,
+      "w": 864,
+      "d": 506,
+      "h": 18,
+      "angle": 0,
+      "final": {
+        "w": 864,
+        "d": 506,
+        "h": 18
+      },
+      "core": {
+        "w": 864,
+        "d": 505,
+        "h": 18
+      },
+      "rough": {
+        "w": 864,
+        "d": 505,
+        "h": 18
+      },
+      "thicknessAxis": "z",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 864,
+          "length": 894
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "c22ed80f-cbac-4307-a8a1-9345f0392c33",
+          "mate": "Levy_0",
+          "id": "j:c22ed80f-cbac-4307-a8a1-9345f0392c33:Levy_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "c22ed80f-cbac-4307-a8a1-9345f0392c33",
+          "mate": "Levy_0",
+          "id": "j:c22ed80f-cbac-4307-a8a1-9345f0392c33:Levy_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 444,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "5d2964cc-8d07-4c92-96c5-f13f7ce6ef86",
+          "mate": "Pravy_0",
+          "id": "j:5d2964cc-8d07-4c92-96c5-f13f7ce6ef86:Pravy_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "5d2964cc-8d07-4c92-96c5-f13f7ce6ef86",
+          "mate": "Pravy_0",
+          "id": "j:5d2964cc-8d07-4c92-96c5-f13f7ce6ef86:Pravy_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 444,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        }
+      ],
+      "hardware": [],
+      "warnings": []
+    },
+    {
+      "id": "V001-D004",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Půda",
+      "group": "Korpus",
+      "key": "Horni_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 1,
+      "grain": "x",
+      "rotate": false,
+      "x": 18,
+      "y": 6,
+      "z": 1762,
+      "w": 864,
+      "d": 506,
+      "h": 18,
+      "angle": 0,
+      "final": {
+        "w": 864,
+        "d": 506,
+        "h": 18
+      },
+      "core": {
+        "w": 864,
+        "d": 505,
+        "h": 18
+      },
+      "rough": {
+        "w": 864,
+        "d": 505,
+        "h": 18
+      },
+      "thicknessAxis": "z",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 864,
+          "length": 894
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "5884aec0-50e4-4faf-9079-33cadc7401d7",
+          "mate": "Levy_0",
+          "id": "j:5884aec0-50e4-4faf-9079-33cadc7401d7:Levy_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "5884aec0-50e4-4faf-9079-33cadc7401d7",
+          "mate": "Levy_0",
+          "id": "j:5884aec0-50e4-4faf-9079-33cadc7401d7:Levy_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 444,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "e92b3c96-5444-42b4-a3ab-5814676d82b8",
+          "mate": "Pravy_0",
+          "id": "j:e92b3c96-5444-42b4-a3ab-5814676d82b8:Pravy_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "e92b3c96-5444-42b4-a3ab-5814676d82b8",
+          "mate": "Pravy_0",
+          "id": "j:e92b3c96-5444-42b4-a3ab-5814676d82b8:Pravy_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 444,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        }
+      ],
+      "hardware": [],
+      "warnings": []
+    },
+    {
+      "id": "V001-D005",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Sokl",
+      "group": "Korpus",
+      "key": "Sokl_0",
+      "material": "Grafit",
+      "code": "ink",
+      "decor": "Grafit",
+      "quantity": 1,
+      "grain": "x",
+      "rotate": false,
+      "x": 0,
+      "y": 444,
+      "z": 0,
+      "w": 900,
+      "d": 18,
+      "h": 80,
+      "angle": 0,
+      "final": {
+        "w": 900,
+        "d": 18,
+        "h": 80
+      },
+      "core": {
+        "w": 900,
+        "d": 18,
+        "h": 80
+      },
+      "rough": {
+        "w": 900,
+        "d": 18,
+        "h": 80
+      },
+      "thicknessAxis": "y",
+      "irregular": false,
+      "bands": [],
+      "trims": {},
+      "operations": [],
+      "hardware": [],
+      "warnings": []
+    },
+    {
+      "id": "V001-D006",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Záda",
+      "group": "Korpus",
+      "key": "Zada_0",
+      "material": "Kronospan · HDF 6 mm",
+      "code": "mat_hdf-6",
+      "decor": "Přírodní",
+      "quantity": 1,
+      "grain": "z",
+      "rotate": false,
+      "x": 0,
+      "y": 0,
+      "z": 80,
+      "w": 900,
+      "d": 6,
+      "h": 1700,
+      "angle": 0,
+      "final": {
+        "w": 900,
+        "d": 6,
+        "h": 1700
+      },
+      "core": {
+        "w": 900,
+        "d": 6,
+        "h": 1700
+      },
+      "rough": {
+        "w": 900,
+        "d": 6,
+        "h": 1700
+      },
+      "thicknessAxis": "y",
+      "irregular": false,
+      "bands": [],
+      "trims": {},
+      "operations": [],
+      "hardware": [],
+      "warnings": []
+    },
+    {
+      "id": "V001-D007",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Police 1",
+      "group": "Korpus/Police",
+      "key": "Police_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 1,
+      "grain": "x",
+      "rotate": false,
+      "x": 18,
+      "y": 6,
+      "z": 640.6666666666666,
+      "w": 864,
+      "d": 494,
+      "h": 18,
+      "angle": 0,
+      "final": {
+        "w": 864,
+        "d": 494,
+        "h": 18
+      },
+      "core": {
+        "w": 864,
+        "d": 492,
+        "h": 18
+      },
+      "rough": {
+        "w": 864,
+        "d": 492,
+        "h": 18
+      },
+      "thicknessAxis": "z",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 2,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 864,
+          "length": 894
+        }
+      ],
+      "trims": {},
+      "operations": [],
+      "hardware": [],
+      "warnings": []
+    },
+    {
+      "id": "V001-D008",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Police 2",
+      "group": "Korpus/Police",
+      "key": "Police_1",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 1,
+      "grain": "x",
+      "rotate": false,
+      "x": 18,
+      "y": 6,
+      "z": 1201.3333333333333,
+      "w": 864,
+      "d": 494,
+      "h": 18,
+      "angle": 0,
+      "final": {
+        "w": 864,
+        "d": 494,
+        "h": 18
+      },
+      "core": {
+        "w": 864,
+        "d": 492,
+        "h": 18
+      },
+      "rough": {
+        "w": 864,
+        "d": 492,
+        "h": 18
+      },
+      "thicknessAxis": "z",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 2,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 864,
+          "length": 894
+        }
+      ],
+      "trims": {},
+      "operations": [],
+      "hardware": [],
+      "warnings": []
+    },
+    {
+      "id": "V001-D009",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Křídlo 1",
+      "group": "Čela",
+      "key": "Dvere_0",
+      "material": "EGGER · PerfectSense DTD P2 · Taupe tmavá · U740 TM9",
+      "code": "U740 TM9",
+      "decor": "Taupe tmavá",
+      "quantity": 1,
+      "grain": "z",
+      "rotate": false,
+      "x": 451.5,
+      "y": 512,
+      "z": 81.5,
+      "w": 447,
+      "d": 18,
+      "h": 1697,
+      "angle": 0,
+      "final": {
+        "w": 447,
+        "d": 18,
+        "h": 1697
+      },
+      "core": {
+        "w": 445,
+        "d": 18,
+        "h": 1695
+      },
+      "rough": {
+        "w": 445,
+        "d": 18,
+        "h": 1695
+      },
+      "thicknessAxis": "y",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "x+",
+          "type": "ABS",
+          "material": "EGGER ABS",
+          "code": "U740 TM9",
+          "decor": "Taupe tmavá",
+          "color": "#918577",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 1697,
+          "length": 1727
+        },
+        {
+          "edge": "x-",
+          "type": "ABS",
+          "material": "EGGER ABS",
+          "code": "U740 TM9",
+          "decor": "Taupe tmavá",
+          "color": "#918577",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 1697,
+          "length": 1727
+        },
+        {
+          "edge": "z-",
+          "type": "ABS",
+          "material": "EGGER ABS",
+          "code": "U740 TM9",
+          "decor": "Taupe tmavá",
+          "color": "#918577",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 447,
+          "length": 477
+        },
+        {
+          "edge": "z+",
+          "type": "ABS",
+          "material": "EGGER ABS",
+          "code": "U740 TM9",
+          "decor": "Taupe tmavá",
+          "color": "#918577",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 447,
+          "length": 477
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:0",
+          "kind": "drill",
+          "face": "y-",
+          "u": 424,
+          "v": 120,
+          "diameter": 35,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:1",
+          "kind": "drill",
+          "face": "y-",
+          "u": 414.5,
+          "v": 97.5,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:2",
+          "kind": "drill",
+          "face": "y-",
+          "u": 414.5,
+          "v": 142.5,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:3",
+          "kind": "drill",
+          "face": "y-",
+          "u": 424,
+          "v": 848.5,
+          "diameter": 35,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:4",
+          "kind": "drill",
+          "face": "y-",
+          "u": 414.5,
+          "v": 826,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:5",
+          "kind": "drill",
+          "face": "y-",
+          "u": 414.5,
+          "v": 871,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:6",
+          "kind": "drill",
+          "face": "y-",
+          "u": 424,
+          "v": 1577,
+          "diameter": 35,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:7",
+          "kind": "drill",
+          "face": "y-",
+          "u": 414.5,
+          "v": 1554.5,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:8",
+          "kind": "drill",
+          "face": "y-",
+          "u": 414.5,
+          "v": 1599.5,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        }
+      ],
+      "hardware": [
+        {
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:Dvere_0",
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "name": "CLIP top BLUMOTION 110° INSERTA",
+          "code": "71B3590",
+          "manufacturer": "Blum",
+          "type": "hinge",
+          "category": "hardware",
+          "count": 3,
+          "unit": "ks"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "V001-D010",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Křídlo 2",
+      "group": "Čela",
+      "key": "Dvere_1",
+      "material": "EGGER · PerfectSense DTD P2 · Taupe tmavá · U740 TM9",
+      "code": "U740 TM9",
+      "decor": "Taupe tmavá",
+      "quantity": 1,
+      "grain": "z",
+      "rotate": false,
+      "x": 1.5,
+      "y": 512,
+      "z": 81.5,
+      "w": 447,
+      "d": 18,
+      "h": 1697,
+      "angle": 0,
+      "final": {
+        "w": 447,
+        "d": 18,
+        "h": 1697
+      },
+      "core": {
+        "w": 445,
+        "d": 18,
+        "h": 1695
+      },
+      "rough": {
+        "w": 445,
+        "d": 18,
+        "h": 1695
+      },
+      "thicknessAxis": "y",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "x+",
+          "type": "ABS",
+          "material": "EGGER ABS",
+          "code": "U740 TM9",
+          "decor": "Taupe tmavá",
+          "color": "#918577",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 1697,
+          "length": 1727
+        },
+        {
+          "edge": "x-",
+          "type": "ABS",
+          "material": "EGGER ABS",
+          "code": "U740 TM9",
+          "decor": "Taupe tmavá",
+          "color": "#918577",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 1697,
+          "length": 1727
+        },
+        {
+          "edge": "z-",
+          "type": "ABS",
+          "material": "EGGER ABS",
+          "code": "U740 TM9",
+          "decor": "Taupe tmavá",
+          "color": "#918577",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 447,
+          "length": 477
+        },
+        {
+          "edge": "z+",
+          "type": "ABS",
+          "material": "EGGER ABS",
+          "code": "U740 TM9",
+          "decor": "Taupe tmavá",
+          "color": "#918577",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 447,
+          "length": 477
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:0",
+          "kind": "drill",
+          "face": "y-",
+          "u": 23,
+          "v": 120,
+          "diameter": 35,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:1",
+          "kind": "drill",
+          "face": "y-",
+          "u": 32.5,
+          "v": 97.5,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:2",
+          "kind": "drill",
+          "face": "y-",
+          "u": 32.5,
+          "v": 142.5,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:3",
+          "kind": "drill",
+          "face": "y-",
+          "u": 23,
+          "v": 848.5,
+          "diameter": 35,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:4",
+          "kind": "drill",
+          "face": "y-",
+          "u": 32.5,
+          "v": 826,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:5",
+          "kind": "drill",
+          "face": "y-",
+          "u": 32.5,
+          "v": 871,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:6",
+          "kind": "drill",
+          "face": "y-",
+          "u": 23,
+          "v": 1577,
+          "diameter": 35,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:7",
+          "kind": "drill",
+          "face": "y-",
+          "u": 32.5,
+          "v": 1554.5,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:8",
+          "kind": "drill",
+          "face": "y-",
+          "u": 32.5,
+          "v": 1599.5,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        }
+      ],
+      "hardware": [
+        {
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:Dvere_1",
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "name": "CLIP top BLUMOTION 110° INSERTA",
+          "code": "71B3590",
+          "manufacturer": "Blum",
+          "type": "hinge",
+          "category": "hardware",
+          "count": 3,
+          "unit": "ks"
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "external": [],
+  "products": [
+    {
+      "id": "V001",
+      "source": "7bdb8b78-0e65-4890-b7f0-85146d313730",
+      "name": "Skříň s panty Blum",
+      "x": 450,
+      "y": 240,
+      "z": 0,
+      "angle": 0,
+      "mirror": true
+    }
+  ],
+  "bom": [
+    {
+      "id": "V001-D001",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Levý bok",
+      "group": "Korpus",
+      "key": "Levy_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 1,
+      "grain": "z",
+      "rotate": false,
+      "x": 882,
+      "y": 6,
+      "z": 80,
+      "w": 18,
+      "d": 506,
+      "h": 1700,
+      "angle": 0,
+      "final": {
+        "w": 18,
+        "d": 506,
+        "h": 1700
+      },
+      "core": {
+        "w": 18,
+        "d": 505,
+        "h": 1700
+      },
+      "rough": {
+        "w": 18,
+        "d": 505,
+        "h": 1700
+      },
+      "thicknessAxis": "x",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 1700,
+          "length": 1730
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "c22ed80f-cbac-4307-a8a1-9345f0392c33",
+          "mate": "Dno_0",
+          "fitting": 0,
+          "id": "j:c22ed80f-cbac-4307-a8a1-9345f0392c33:Dno_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "c22ed80f-cbac-4307-a8a1-9345f0392c33",
+          "mate": "Dno_0",
+          "fitting": 0,
+          "id": "j:c22ed80f-cbac-4307-a8a1-9345f0392c33:Dno_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 444,
+          "v": 9,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "5884aec0-50e4-4faf-9079-33cadc7401d7",
+          "mate": "Horni_0",
+          "fitting": 1,
+          "id": "j:5884aec0-50e4-4faf-9079-33cadc7401d7:Horni_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 62,
+          "v": 1691,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "5884aec0-50e4-4faf-9079-33cadc7401d7",
+          "mate": "Horni_0",
+          "fitting": 1,
+          "id": "j:5884aec0-50e4-4faf-9079-33cadc7401d7:Horni_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 444,
+          "v": 1691,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "2f62089d-cce4-437f-b116-26f465e3b384",
+          "mate": "Police_0",
+          "fitting": 2,
+          "id": "j:2f62089d-cce4-437f-b116-26f465e3b384:Police_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 56,
+          "v": 556.91666667,
+          "diameter": 5,
+          "depth": 9,
+          "through": false
+        },
+        {
+          "jointId": "2f62089d-cce4-437f-b116-26f465e3b384",
+          "mate": "Police_0",
+          "fitting": 2,
+          "id": "j:2f62089d-cce4-437f-b116-26f465e3b384:Police_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 438,
+          "v": 556.91666667,
+          "diameter": 5,
+          "depth": 9,
+          "through": false
+        },
+        {
+          "jointId": "2f62089d-cce4-437f-b116-26f465e3b384",
+          "mate": "Police_1",
+          "fitting": 3,
+          "id": "j:2f62089d-cce4-437f-b116-26f465e3b384:Police_1:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 56,
+          "v": 1117.58333333,
+          "diameter": 5,
+          "depth": 9,
+          "through": false
+        },
+        {
+          "jointId": "2f62089d-cce4-437f-b116-26f465e3b384",
+          "mate": "Police_1",
+          "fitting": 3,
+          "id": "j:2f62089d-cce4-437f-b116-26f465e3b384:Police_1:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 438,
+          "v": 1117.58333333,
+          "diameter": 5,
+          "depth": 9,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Dvere_0",
+          "fitting": 4,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Dvere_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 469,
+          "v": 105.5,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Dvere_0",
+          "fitting": 4,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Dvere_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 469,
+          "v": 137.5,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Dvere_0",
+          "fitting": 4,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Dvere_0:2",
+          "kind": "drill",
+          "face": "x-",
+          "u": 469,
+          "v": 834,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Dvere_0",
+          "fitting": 4,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Dvere_0:3",
+          "kind": "drill",
+          "face": "x-",
+          "u": 469,
+          "v": 866,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Dvere_0",
+          "fitting": 4,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Dvere_0:4",
+          "kind": "drill",
+          "face": "x-",
+          "u": 469,
+          "v": 1562.5,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Dvere_0",
+          "fitting": 4,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Dvere_0:5",
+          "kind": "drill",
+          "face": "x-",
+          "u": 469,
+          "v": 1594.5,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        }
+      ],
+      "hardware": [
+        {
+          "id": "j:c22ed80f-cbac-4307-a8a1-9345f0392c33:Dno_0:Levy_0",
+          "jointId": "c22ed80f-cbac-4307-a8a1-9345f0392c33",
+          "mate": "Dno_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:5884aec0-50e4-4faf-9079-33cadc7401d7:Horni_0:Levy_0",
+          "jointId": "5884aec0-50e4-4faf-9079-33cadc7401d7",
+          "mate": "Horni_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:2f62089d-cce4-437f-b116-26f465e3b384:Police_0:Levy_0",
+          "jointId": "2f62089d-cce4-437f-b116-26f465e3b384",
+          "mate": "Police_0",
+          "name": "Podpěrka s osazením Ø5",
+          "code": "16181",
+          "manufacturer": "Hettich",
+          "type": "shelf",
+          "category": "hardware",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:2f62089d-cce4-437f-b116-26f465e3b384:Police_1:Levy_0",
+          "jointId": "2f62089d-cce4-437f-b116-26f465e3b384",
+          "mate": "Police_1",
+          "name": "Podpěrka s osazením Ø5",
+          "code": "16181",
+          "manufacturer": "Hettich",
+          "type": "shelf",
+          "category": "hardware",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Dvere_0:Levy_0",
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Dvere_0",
+          "name": "Křížová podložka CLIP 0 mm",
+          "code": "173H7100",
+          "manufacturer": "Blum",
+          "type": "plate",
+          "category": "hardware",
+          "count": 3,
+          "unit": "ks"
+        }
+      ],
+      "warnings": [],
+      "ids": [
+        "V001-D001"
+      ]
+    },
+    {
+      "id": "V001-D002",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Pravý bok",
+      "group": "Korpus",
+      "key": "Pravy_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 1,
+      "grain": "z",
+      "rotate": false,
+      "x": 0,
+      "y": 6,
+      "z": 80,
+      "w": 18,
+      "d": 506,
+      "h": 1700,
+      "angle": 0,
+      "final": {
+        "w": 18,
+        "d": 506,
+        "h": 1700
+      },
+      "core": {
+        "w": 18,
+        "d": 505,
+        "h": 1700
+      },
+      "rough": {
+        "w": 18,
+        "d": 505,
+        "h": 1700
+      },
+      "thicknessAxis": "x",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 1700,
+          "length": 1730
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "5d2964cc-8d07-4c92-96c5-f13f7ce6ef86",
+          "mate": "Dno_0",
+          "fitting": 0,
+          "id": "j:5d2964cc-8d07-4c92-96c5-f13f7ce6ef86:Dno_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "5d2964cc-8d07-4c92-96c5-f13f7ce6ef86",
+          "mate": "Dno_0",
+          "fitting": 0,
+          "id": "j:5d2964cc-8d07-4c92-96c5-f13f7ce6ef86:Dno_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 444,
+          "v": 9,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "e92b3c96-5444-42b4-a3ab-5814676d82b8",
+          "mate": "Horni_0",
+          "fitting": 1,
+          "id": "j:e92b3c96-5444-42b4-a3ab-5814676d82b8:Horni_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 62,
+          "v": 1691,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "e92b3c96-5444-42b4-a3ab-5814676d82b8",
+          "mate": "Horni_0",
+          "fitting": 1,
+          "id": "j:e92b3c96-5444-42b4-a3ab-5814676d82b8:Horni_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 444,
+          "v": 1691,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "32532dd2-6068-424c-b5cb-0b51b279f61b",
+          "mate": "Police_0",
+          "fitting": 2,
+          "id": "j:32532dd2-6068-424c-b5cb-0b51b279f61b:Police_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 56,
+          "v": 556.91666667,
+          "diameter": 5,
+          "depth": 9,
+          "through": false
+        },
+        {
+          "jointId": "32532dd2-6068-424c-b5cb-0b51b279f61b",
+          "mate": "Police_0",
+          "fitting": 2,
+          "id": "j:32532dd2-6068-424c-b5cb-0b51b279f61b:Police_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 438,
+          "v": 556.91666667,
+          "diameter": 5,
+          "depth": 9,
+          "through": false
+        },
+        {
+          "jointId": "32532dd2-6068-424c-b5cb-0b51b279f61b",
+          "mate": "Police_1",
+          "fitting": 3,
+          "id": "j:32532dd2-6068-424c-b5cb-0b51b279f61b:Police_1:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 56,
+          "v": 1117.58333333,
+          "diameter": 5,
+          "depth": 9,
+          "through": false
+        },
+        {
+          "jointId": "32532dd2-6068-424c-b5cb-0b51b279f61b",
+          "mate": "Police_1",
+          "fitting": 3,
+          "id": "j:32532dd2-6068-424c-b5cb-0b51b279f61b:Police_1:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 438,
+          "v": 1117.58333333,
+          "diameter": 5,
+          "depth": 9,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Dvere_1",
+          "fitting": 4,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Dvere_1:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 469,
+          "v": 105.5,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Dvere_1",
+          "fitting": 4,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Dvere_1:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 469,
+          "v": 137.5,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Dvere_1",
+          "fitting": 4,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Dvere_1:2",
+          "kind": "drill",
+          "face": "x+",
+          "u": 469,
+          "v": 834,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Dvere_1",
+          "fitting": 4,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Dvere_1:3",
+          "kind": "drill",
+          "face": "x+",
+          "u": 469,
+          "v": 866,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Dvere_1",
+          "fitting": 4,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Dvere_1:4",
+          "kind": "drill",
+          "face": "x+",
+          "u": 469,
+          "v": 1562.5,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Dvere_1",
+          "fitting": 4,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Dvere_1:5",
+          "kind": "drill",
+          "face": "x+",
+          "u": 469,
+          "v": 1594.5,
+          "diameter": 2.5,
+          "depth": 12,
+          "through": false
+        }
+      ],
+      "hardware": [
+        {
+          "id": "j:5d2964cc-8d07-4c92-96c5-f13f7ce6ef86:Dno_0:Pravy_0",
+          "jointId": "5d2964cc-8d07-4c92-96c5-f13f7ce6ef86",
+          "mate": "Dno_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:e92b3c96-5444-42b4-a3ab-5814676d82b8:Horni_0:Pravy_0",
+          "jointId": "e92b3c96-5444-42b4-a3ab-5814676d82b8",
+          "mate": "Horni_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:32532dd2-6068-424c-b5cb-0b51b279f61b:Police_0:Pravy_0",
+          "jointId": "32532dd2-6068-424c-b5cb-0b51b279f61b",
+          "mate": "Police_0",
+          "name": "Podpěrka s osazením Ø5",
+          "code": "16181",
+          "manufacturer": "Hettich",
+          "type": "shelf",
+          "category": "hardware",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:32532dd2-6068-424c-b5cb-0b51b279f61b:Police_1:Pravy_0",
+          "jointId": "32532dd2-6068-424c-b5cb-0b51b279f61b",
+          "mate": "Police_1",
+          "name": "Podpěrka s osazením Ø5",
+          "code": "16181",
+          "manufacturer": "Hettich",
+          "type": "shelf",
+          "category": "hardware",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Dvere_1:Pravy_0",
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Dvere_1",
+          "name": "Křížová podložka CLIP 0 mm",
+          "code": "173H7100",
+          "manufacturer": "Blum",
+          "type": "plate",
+          "category": "hardware",
+          "count": 3,
+          "unit": "ks"
+        }
+      ],
+      "warnings": [],
+      "ids": [
+        "V001-D002"
+      ]
+    },
+    {
+      "id": "V001-D003",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Dno",
+      "group": "Korpus",
+      "key": "Dno_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 2,
+      "grain": "x",
+      "rotate": false,
+      "x": 18,
+      "y": 6,
+      "z": 80,
+      "w": 864,
+      "d": 506,
+      "h": 18,
+      "angle": 0,
+      "final": {
+        "w": 864,
+        "d": 506,
+        "h": 18
+      },
+      "core": {
+        "w": 864,
+        "d": 505,
+        "h": 18
+      },
+      "rough": {
+        "w": 864,
+        "d": 505,
+        "h": 18
+      },
+      "thicknessAxis": "z",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 864,
+          "length": 894
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "c22ed80f-cbac-4307-a8a1-9345f0392c33",
+          "mate": "Levy_0",
+          "id": "j:c22ed80f-cbac-4307-a8a1-9345f0392c33:Levy_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "c22ed80f-cbac-4307-a8a1-9345f0392c33",
+          "mate": "Levy_0",
+          "id": "j:c22ed80f-cbac-4307-a8a1-9345f0392c33:Levy_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 444,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "5d2964cc-8d07-4c92-96c5-f13f7ce6ef86",
+          "mate": "Pravy_0",
+          "id": "j:5d2964cc-8d07-4c92-96c5-f13f7ce6ef86:Pravy_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "5d2964cc-8d07-4c92-96c5-f13f7ce6ef86",
+          "mate": "Pravy_0",
+          "id": "j:5d2964cc-8d07-4c92-96c5-f13f7ce6ef86:Pravy_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 444,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        }
+      ],
+      "hardware": [],
+      "warnings": [],
+      "ids": [
+        "V001-D003",
+        "V001-D004"
+      ]
+    },
+    {
+      "id": "V001-D005",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Sokl",
+      "group": "Korpus",
+      "key": "Sokl_0",
+      "material": "Grafit",
+      "code": "ink",
+      "decor": "Grafit",
+      "quantity": 1,
+      "grain": "x",
+      "rotate": false,
+      "x": 0,
+      "y": 444,
+      "z": 0,
+      "w": 900,
+      "d": 18,
+      "h": 80,
+      "angle": 0,
+      "final": {
+        "w": 900,
+        "d": 18,
+        "h": 80
+      },
+      "core": {
+        "w": 900,
+        "d": 18,
+        "h": 80
+      },
+      "rough": {
+        "w": 900,
+        "d": 18,
+        "h": 80
+      },
+      "thicknessAxis": "y",
+      "irregular": false,
+      "bands": [],
+      "trims": {},
+      "operations": [],
+      "hardware": [],
+      "warnings": [],
+      "ids": [
+        "V001-D005"
+      ]
+    },
+    {
+      "id": "V001-D006",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Záda",
+      "group": "Korpus",
+      "key": "Zada_0",
+      "material": "Kronospan · HDF 6 mm",
+      "code": "mat_hdf-6",
+      "decor": "Přírodní",
+      "quantity": 1,
+      "grain": "z",
+      "rotate": false,
+      "x": 0,
+      "y": 0,
+      "z": 80,
+      "w": 900,
+      "d": 6,
+      "h": 1700,
+      "angle": 0,
+      "final": {
+        "w": 900,
+        "d": 6,
+        "h": 1700
+      },
+      "core": {
+        "w": 900,
+        "d": 6,
+        "h": 1700
+      },
+      "rough": {
+        "w": 900,
+        "d": 6,
+        "h": 1700
+      },
+      "thicknessAxis": "y",
+      "irregular": false,
+      "bands": [],
+      "trims": {},
+      "operations": [],
+      "hardware": [],
+      "warnings": [],
+      "ids": [
+        "V001-D006"
+      ]
+    },
+    {
+      "id": "V001-D007",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Police 1",
+      "group": "Korpus/Police",
+      "key": "Police_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 2,
+      "grain": "x",
+      "rotate": false,
+      "x": 18,
+      "y": 6,
+      "z": 640.6666666666666,
+      "w": 864,
+      "d": 494,
+      "h": 18,
+      "angle": 0,
+      "final": {
+        "w": 864,
+        "d": 494,
+        "h": 18
+      },
+      "core": {
+        "w": 864,
+        "d": 492,
+        "h": 18
+      },
+      "rough": {
+        "w": 864,
+        "d": 492,
+        "h": 18
+      },
+      "thicknessAxis": "z",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 2,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 864,
+          "length": 894
+        }
+      ],
+      "trims": {},
+      "operations": [],
+      "hardware": [],
+      "warnings": [],
+      "ids": [
+        "V001-D007",
+        "V001-D008"
+      ]
+    },
+    {
+      "id": "V001-D009",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Křídlo 1",
+      "group": "Čela",
+      "key": "Dvere_0",
+      "material": "EGGER · PerfectSense DTD P2 · Taupe tmavá · U740 TM9",
+      "code": "U740 TM9",
+      "decor": "Taupe tmavá",
+      "quantity": 1,
+      "grain": "z",
+      "rotate": false,
+      "x": 451.5,
+      "y": 512,
+      "z": 81.5,
+      "w": 447,
+      "d": 18,
+      "h": 1697,
+      "angle": 0,
+      "final": {
+        "w": 447,
+        "d": 18,
+        "h": 1697
+      },
+      "core": {
+        "w": 445,
+        "d": 18,
+        "h": 1695
+      },
+      "rough": {
+        "w": 445,
+        "d": 18,
+        "h": 1695
+      },
+      "thicknessAxis": "y",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "x+",
+          "type": "ABS",
+          "material": "EGGER ABS",
+          "code": "U740 TM9",
+          "decor": "Taupe tmavá",
+          "color": "#918577",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 1697,
+          "length": 1727
+        },
+        {
+          "edge": "x-",
+          "type": "ABS",
+          "material": "EGGER ABS",
+          "code": "U740 TM9",
+          "decor": "Taupe tmavá",
+          "color": "#918577",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 1697,
+          "length": 1727
+        },
+        {
+          "edge": "z-",
+          "type": "ABS",
+          "material": "EGGER ABS",
+          "code": "U740 TM9",
+          "decor": "Taupe tmavá",
+          "color": "#918577",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 447,
+          "length": 477
+        },
+        {
+          "edge": "z+",
+          "type": "ABS",
+          "material": "EGGER ABS",
+          "code": "U740 TM9",
+          "decor": "Taupe tmavá",
+          "color": "#918577",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 447,
+          "length": 477
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:0",
+          "kind": "drill",
+          "face": "y-",
+          "u": 424,
+          "v": 120,
+          "diameter": 35,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:1",
+          "kind": "drill",
+          "face": "y-",
+          "u": 414.5,
+          "v": 97.5,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:2",
+          "kind": "drill",
+          "face": "y-",
+          "u": 414.5,
+          "v": 142.5,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:3",
+          "kind": "drill",
+          "face": "y-",
+          "u": 424,
+          "v": 848.5,
+          "diameter": 35,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:4",
+          "kind": "drill",
+          "face": "y-",
+          "u": 414.5,
+          "v": 826,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:5",
+          "kind": "drill",
+          "face": "y-",
+          "u": 414.5,
+          "v": 871,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:6",
+          "kind": "drill",
+          "face": "y-",
+          "u": 424,
+          "v": 1577,
+          "diameter": 35,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:7",
+          "kind": "drill",
+          "face": "y-",
+          "u": 414.5,
+          "v": 1554.5,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "fitting": 0,
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:8",
+          "kind": "drill",
+          "face": "y-",
+          "u": 414.5,
+          "v": 1599.5,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        }
+      ],
+      "hardware": [
+        {
+          "id": "j:73351211-222d-401d-b671-7e08682f65d2:Levy_0:Dvere_0",
+          "jointId": "73351211-222d-401d-b671-7e08682f65d2",
+          "mate": "Levy_0",
+          "name": "CLIP top BLUMOTION 110° INSERTA",
+          "code": "71B3590",
+          "manufacturer": "Blum",
+          "type": "hinge",
+          "category": "hardware",
+          "count": 3,
+          "unit": "ks"
+        }
+      ],
+      "warnings": [],
+      "ids": [
+        "V001-D009"
+      ]
+    },
+    {
+      "id": "V001-D010",
+      "productId": "V001",
+      "product": "Skříň s panty Blum",
+      "name": "Křídlo 2",
+      "group": "Čela",
+      "key": "Dvere_1",
+      "material": "EGGER · PerfectSense DTD P2 · Taupe tmavá · U740 TM9",
+      "code": "U740 TM9",
+      "decor": "Taupe tmavá",
+      "quantity": 1,
+      "grain": "z",
+      "rotate": false,
+      "x": 1.5,
+      "y": 512,
+      "z": 81.5,
+      "w": 447,
+      "d": 18,
+      "h": 1697,
+      "angle": 0,
+      "final": {
+        "w": 447,
+        "d": 18,
+        "h": 1697
+      },
+      "core": {
+        "w": 445,
+        "d": 18,
+        "h": 1695
+      },
+      "rough": {
+        "w": 445,
+        "d": 18,
+        "h": 1695
+      },
+      "thicknessAxis": "y",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "x+",
+          "type": "ABS",
+          "material": "EGGER ABS",
+          "code": "U740 TM9",
+          "decor": "Taupe tmavá",
+          "color": "#918577",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 1697,
+          "length": 1727
+        },
+        {
+          "edge": "x-",
+          "type": "ABS",
+          "material": "EGGER ABS",
+          "code": "U740 TM9",
+          "decor": "Taupe tmavá",
+          "color": "#918577",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 1697,
+          "length": 1727
+        },
+        {
+          "edge": "z-",
+          "type": "ABS",
+          "material": "EGGER ABS",
+          "code": "U740 TM9",
+          "decor": "Taupe tmavá",
+          "color": "#918577",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 447,
+          "length": 477
+        },
+        {
+          "edge": "z+",
+          "type": "ABS",
+          "material": "EGGER ABS",
+          "code": "U740 TM9",
+          "decor": "Taupe tmavá",
+          "color": "#918577",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 447,
+          "length": 477
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:0",
+          "kind": "drill",
+          "face": "y-",
+          "u": 23,
+          "v": 120,
+          "diameter": 35,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:1",
+          "kind": "drill",
+          "face": "y-",
+          "u": 32.5,
+          "v": 97.5,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:2",
+          "kind": "drill",
+          "face": "y-",
+          "u": 32.5,
+          "v": 142.5,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:3",
+          "kind": "drill",
+          "face": "y-",
+          "u": 23,
+          "v": 848.5,
+          "diameter": 35,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:4",
+          "kind": "drill",
+          "face": "y-",
+          "u": 32.5,
+          "v": 826,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:5",
+          "kind": "drill",
+          "face": "y-",
+          "u": 32.5,
+          "v": 871,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:6",
+          "kind": "drill",
+          "face": "y-",
+          "u": 23,
+          "v": 1577,
+          "diameter": 35,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:7",
+          "kind": "drill",
+          "face": "y-",
+          "u": 32.5,
+          "v": 1554.5,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        },
+        {
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "fitting": 0,
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:8",
+          "kind": "drill",
+          "face": "y-",
+          "u": 32.5,
+          "v": 1599.5,
+          "diameter": 8,
+          "depth": 13,
+          "through": false
+        }
+      ],
+      "hardware": [
+        {
+          "id": "j:fd7a4e35-5a27-45bd-9fff-d43ad4606ae7:Pravy_0:Dvere_1",
+          "jointId": "fd7a4e35-5a27-45bd-9fff-d43ad4606ae7",
+          "mate": "Pravy_0",
+          "name": "CLIP top BLUMOTION 110° INSERTA",
+          "code": "71B3590",
+          "manufacturer": "Blum",
+          "type": "hinge",
+          "category": "hardware",
+          "count": 3,
+          "unit": "ks"
+        }
+      ],
+      "warnings": [],
+      "ids": [
+        "V001-D010"
+      ]
+    }
+  ],
+  "hardware": [
+    {
+      "code": "267.83.230",
+      "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+      "type": "dowel",
+      "category": "fastener",
+      "manufacturer": "Häfele",
+      "unit": "ks",
+      "count": 8
+    },
+    {
+      "code": "16181",
+      "name": "Podpěrka s osazením Ø5",
+      "type": "shelf",
+      "category": "hardware",
+      "manufacturer": "Hettich",
+      "unit": "ks",
+      "count": 8
+    },
+    {
+      "code": "173H7100",
+      "name": "Křížová podložka CLIP 0 mm",
+      "type": "plate",
+      "category": "hardware",
+      "manufacturer": "Blum",
+      "unit": "ks",
+      "count": 6
+    },
+    {
+      "code": "71B3590",
+      "name": "CLIP top BLUMOTION 110° INSERTA",
+      "type": "hinge",
+      "category": "hardware",
+      "manufacturer": "Blum",
+      "unit": "ks",
+      "count": 6
+    }
+  ],
+  "edges": [
+    {
+      "code": "040.0020.",
+      "type": "ABS",
+      "material": "Ostermann ABS",
+      "decor": "Bílá",
+      "color": "#f6f5f3",
+      "thickness": 1,
+      "width": 23,
+      "quantity": 4,
+      "length": 5248
+    },
+    {
+      "code": "040.0020.",
+      "type": "ABS",
+      "material": "Ostermann ABS",
+      "decor": "Bílá",
+      "color": "#f6f5f3",
+      "thickness": 2,
+      "width": 23,
+      "quantity": 2,
+      "length": 1788
+    },
+    {
+      "code": "U740 TM9",
+      "type": "ABS",
+      "material": "EGGER ABS",
+      "decor": "Taupe tmavá",
+      "color": "#918577",
+      "thickness": 1,
+      "width": 23,
+      "quantity": 8,
+      "length": 8816
+    }
+  ],
+  "materials": [
+    {
+      "code": "8685 SM",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "decor": "Sněhově bílá",
+      "thickness": 18,
+      "quantity": 6,
+      "area": 3.439816,
+      "length": 0,
+      "rod": false
+    },
+    {
+      "code": "ink",
+      "material": "Grafit",
+      "decor": "Grafit",
+      "thickness": 18,
+      "quantity": 1,
+      "area": 0.072,
+      "length": 0,
+      "rod": false
+    },
+    {
+      "code": "mat_hdf-6",
+      "material": "Kronospan · HDF 6 mm",
+      "decor": "Přírodní",
+      "thickness": 6,
+      "quantity": 1,
+      "area": 1.53,
+      "length": 0,
+      "rod": false
+    },
+    {
+      "code": "U740 TM9",
+      "material": "EGGER · PerfectSense DTD P2 · Taupe tmavá · U740 TM9",
+      "decor": "Taupe tmavá",
+      "thickness": 18,
+      "quantity": 2,
+      "area": 1.50855,
+      "length": 0,
+      "rod": false
+    }
+  ],
+  "cutting": {
+    "kerf": 3.2,
+    "width": 2800,
+    "height": 2070,
+    "sheets": [
+      {
+        "code": "8685 SM",
+        "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+        "decor": "Sněhově bílá",
+        "thickness": 18,
+        "width": 2800,
+        "height": 2070,
+        "utilization": 59.348102139406485,
+        "placements": [
+          {
+            "id": "V001-D001",
+            "x": 0,
+            "y": 0,
+            "w": 1700,
+            "h": 505,
+            "rotated": true,
+            "first": "y"
+          },
+          {
+            "id": "V001-D002",
+            "x": 0,
+            "y": 508.2,
+            "w": 1700,
+            "h": 505,
+            "rotated": true,
+            "first": "y"
+          },
+          {
+            "id": "V001-D003",
+            "x": 1703.2,
+            "y": 0,
+            "w": 864,
+            "h": 505,
+            "rotated": false,
+            "first": "x"
+          },
+          {
+            "id": "V001-D004",
+            "x": 1703.2,
+            "y": 508.2,
+            "w": 864,
+            "h": 505,
+            "rotated": false,
+            "first": "x"
+          },
+          {
+            "id": "V001-D007",
+            "x": 0,
+            "y": 1016.4000000000001,
+            "w": 864,
+            "h": 492,
+            "rotated": false,
+            "first": "x"
+          },
+          {
+            "id": "V001-D008",
+            "x": 0,
+            "y": 1511.6000000000001,
+            "w": 864,
+            "h": 492,
+            "rotated": false,
+            "first": "y"
+          }
+        ]
+      },
+      {
+        "code": "ink",
+        "material": "Grafit",
+        "decor": "Grafit",
+        "thickness": 18,
+        "width": 2800,
+        "height": 2070,
+        "utilization": 1.2422360248447204,
+        "placements": [
+          {
+            "id": "V001-D005",
+            "x": 0,
+            "y": 0,
+            "w": 900,
+            "h": 80,
+            "rotated": false,
+            "first": "y"
+          }
+        ]
+      },
+      {
+        "code": "mat_hdf-6",
+        "material": "Kronospan · HDF 6 mm",
+        "decor": "Přírodní",
+        "thickness": 6,
+        "width": 2800,
+        "height": 2070,
+        "utilization": 26.39751552795031,
+        "placements": [
+          {
+            "id": "V001-D006",
+            "x": 0,
+            "y": 0,
+            "w": 1700,
+            "h": 900,
+            "rotated": true,
+            "first": "y"
+          }
+        ]
+      },
+      {
+        "code": "U740 TM9",
+        "material": "EGGER · PerfectSense DTD P2 · Taupe tmavá · U740 TM9",
+        "decor": "Taupe tmavá",
+        "thickness": 18,
+        "width": 2800,
+        "height": 2070,
+        "utilization": 26.027432712215322,
+        "placements": [
+          {
+            "id": "V001-D009",
+            "x": 0,
+            "y": 0,
+            "w": 1695,
+            "h": 445,
+            "rotated": true,
+            "first": "y"
+          },
+          {
+            "id": "V001-D010",
+            "x": 0,
+            "y": 448.2,
+            "w": 1695,
+            "h": 445,
+            "rotated": true,
+            "first": "y"
+          }
+        ]
+      }
+    ],
+    "skipped": [],
+    "reasons": {}
+  },
+  "profile": {
+    "name": "Dílna",
+    "basis": "rough",
+    "delimiter": ";",
+    "decimal": ","
+  },
+  "formats": [
+    "json",
+    "csv",
+    "xlsx",
+    "pdf",
+    "dxf",
+    "step"
+  ],
+  "purchases": [
+    {
+      "kind": "sheet",
+      "code": "8685 SM",
+      "name": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "decor": "Sněhově bílá",
+      "width": 2800,
+      "height": 2070,
+      "thickness": 18,
+      "unit": "ks",
+      "quantity": 1,
+      "ids": [
+        "V001-D001",
+        "V001-D002",
+        "V001-D003",
+        "V001-D004",
+        "V001-D007",
+        "V001-D008"
+      ]
+    },
+    {
+      "kind": "sheet",
+      "code": "ink",
+      "name": "Grafit",
+      "decor": "Grafit",
+      "width": 2800,
+      "height": 2070,
+      "thickness": 18,
+      "unit": "ks",
+      "quantity": 1,
+      "ids": [
+        "V001-D005"
+      ]
+    },
+    {
+      "kind": "sheet",
+      "code": "mat_hdf-6",
+      "name": "Kronospan · HDF 6 mm",
+      "decor": "Přírodní",
+      "width": 2800,
+      "height": 2070,
+      "thickness": 6,
+      "unit": "ks",
+      "quantity": 1,
+      "ids": [
+        "V001-D006"
+      ]
+    },
+    {
+      "kind": "sheet",
+      "code": "U740 TM9",
+      "name": "EGGER · PerfectSense DTD P2 · Taupe tmavá · U740 TM9",
+      "decor": "Taupe tmavá",
+      "width": 2800,
+      "height": 2070,
+      "thickness": 18,
+      "unit": "ks",
+      "quantity": 1,
+      "ids": [
+        "V001-D009",
+        "V001-D010"
+      ]
+    },
+    {
+      "kind": "tape",
+      "code": "040.0020.",
+      "name": "Ostermann ABS",
+      "decor": "Bílá",
+      "type": "ABS",
+      "color": "#f6f5f3",
+      "width": 23,
+      "thickness": 1,
+      "unit": "m",
+      "quantity": 5.248,
+      "ids": [
+        "V001-D001",
+        "V001-D002",
+        "V001-D003",
+        "V001-D004"
+      ]
+    },
+    {
+      "kind": "fastener",
+      "code": "267.83.230",
+      "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+      "manufacturer": "Häfele",
+      "type": "dowel",
+      "unit": "ks",
+      "quantity": 8,
+      "ids": [
+        "V001-D001",
+        "V001-D002"
+      ]
+    },
+    {
+      "kind": "hardware",
+      "code": "16181",
+      "name": "Podpěrka s osazením Ø5",
+      "manufacturer": "Hettich",
+      "type": "shelf",
+      "unit": "ks",
+      "quantity": 8,
+      "ids": [
+        "V001-D001",
+        "V001-D002"
+      ]
+    },
+    {
+      "kind": "hardware",
+      "code": "173H7100",
+      "name": "Křížová podložka CLIP 0 mm",
+      "manufacturer": "Blum",
+      "type": "plate",
+      "unit": "ks",
+      "quantity": 6,
+      "ids": [
+        "V001-D001",
+        "V001-D002"
+      ]
+    },
+    {
+      "kind": "tape",
+      "code": "040.0020.",
+      "name": "Ostermann ABS",
+      "decor": "Bílá",
+      "type": "ABS",
+      "color": "#f6f5f3",
+      "width": 23,
+      "thickness": 2,
+      "unit": "m",
+      "quantity": 1.788,
+      "ids": [
+        "V001-D007",
+        "V001-D008"
+      ]
+    },
+    {
+      "kind": "tape",
+      "code": "U740 TM9",
+      "name": "EGGER ABS",
+      "decor": "Taupe tmavá",
+      "type": "ABS",
+      "color": "#918577",
+      "width": 23,
+      "thickness": 1,
+      "unit": "m",
+      "quantity": 8.816,
+      "ids": [
+        "V001-D009",
+        "V001-D010"
+      ]
+    },
+    {
+      "kind": "hardware",
+      "code": "71B3590",
+      "name": "CLIP top BLUMOTION 110° INSERTA",
+      "manufacturer": "Blum",
+      "type": "hinge",
+      "unit": "ks",
+      "quantity": 6,
+      "ids": [
+        "V001-D009",
+        "V001-D010"
+      ]
+    }
+  ]
+}

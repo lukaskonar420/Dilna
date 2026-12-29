@@ -1,0 +1,1995 @@
+{
+  "schema": "dilna.production/1",
+  "name": "Korpus na kolíky",
+  "units": "mm",
+  "parts": [
+    {
+      "id": "V001-D001",
+      "productId": "V001",
+      "product": "Korpus na kolíky",
+      "name": "Levý bok",
+      "group": "Korpus",
+      "key": "Levy_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 1,
+      "grain": "z",
+      "rotate": false,
+      "x": 762,
+      "y": 6,
+      "z": 80,
+      "w": 18,
+      "d": 456,
+      "h": 840,
+      "angle": 0,
+      "final": {
+        "w": 18,
+        "d": 456,
+        "h": 840
+      },
+      "core": {
+        "w": 18,
+        "d": 455,
+        "h": 840
+      },
+      "rough": {
+        "w": 18,
+        "d": 455,
+        "h": 840
+      },
+      "thicknessAxis": "x",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 840,
+          "length": 870
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "9179cce9-996f-450f-a084-fedb5ff5e37a",
+          "mate": "Dno_0",
+          "fitting": 0,
+          "id": "j:9179cce9-996f-450f-a084-fedb5ff5e37a:Dno_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "9179cce9-996f-450f-a084-fedb5ff5e37a",
+          "mate": "Dno_0",
+          "fitting": 0,
+          "id": "j:9179cce9-996f-450f-a084-fedb5ff5e37a:Dno_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 394,
+          "v": 9,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "44739e00-3537-48a9-b9ac-7c089d4cbbc6",
+          "mate": "Horni_0",
+          "fitting": 1,
+          "id": "j:44739e00-3537-48a9-b9ac-7c089d4cbbc6:Horni_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 62,
+          "v": 831,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "44739e00-3537-48a9-b9ac-7c089d4cbbc6",
+          "mate": "Horni_0",
+          "fitting": 1,
+          "id": "j:44739e00-3537-48a9-b9ac-7c089d4cbbc6:Horni_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 394,
+          "v": 831,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Police_0",
+          "fitting": 2,
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Police_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 56,
+          "v": 283,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Police_0",
+          "fitting": 2,
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Police_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 388,
+          "v": 283,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Police_1",
+          "fitting": 3,
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Police_1:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 56,
+          "v": 557,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Police_1",
+          "fitting": 3,
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Police_1:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 388,
+          "v": 557,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        }
+      ],
+      "hardware": [
+        {
+          "id": "j:9179cce9-996f-450f-a084-fedb5ff5e37a:Dno_0:Levy_0",
+          "jointId": "9179cce9-996f-450f-a084-fedb5ff5e37a",
+          "mate": "Dno_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:44739e00-3537-48a9-b9ac-7c089d4cbbc6:Horni_0:Levy_0",
+          "jointId": "44739e00-3537-48a9-b9ac-7c089d4cbbc6",
+          "mate": "Horni_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Police_0:Levy_0",
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Police_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Police_1:Levy_0",
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Police_1",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "V001-D002",
+      "productId": "V001",
+      "product": "Korpus na kolíky",
+      "name": "Pravý bok",
+      "group": "Korpus",
+      "key": "Pravy_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 1,
+      "grain": "z",
+      "rotate": false,
+      "x": 0,
+      "y": 6,
+      "z": 80,
+      "w": 18,
+      "d": 456,
+      "h": 840,
+      "angle": 0,
+      "final": {
+        "w": 18,
+        "d": 456,
+        "h": 840
+      },
+      "core": {
+        "w": 18,
+        "d": 455,
+        "h": 840
+      },
+      "rough": {
+        "w": 18,
+        "d": 455,
+        "h": 840
+      },
+      "thicknessAxis": "x",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 840,
+          "length": 870
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "62bfc0d9-45ff-4908-addf-6fde38c36dbb",
+          "mate": "Dno_0",
+          "fitting": 0,
+          "id": "j:62bfc0d9-45ff-4908-addf-6fde38c36dbb:Dno_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "62bfc0d9-45ff-4908-addf-6fde38c36dbb",
+          "mate": "Dno_0",
+          "fitting": 0,
+          "id": "j:62bfc0d9-45ff-4908-addf-6fde38c36dbb:Dno_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 394,
+          "v": 9,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "89a5fb19-c660-4881-91d9-90cea2606b58",
+          "mate": "Horni_0",
+          "fitting": 1,
+          "id": "j:89a5fb19-c660-4881-91d9-90cea2606b58:Horni_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 62,
+          "v": 831,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "89a5fb19-c660-4881-91d9-90cea2606b58",
+          "mate": "Horni_0",
+          "fitting": 1,
+          "id": "j:89a5fb19-c660-4881-91d9-90cea2606b58:Horni_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 394,
+          "v": 831,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Police_0",
+          "fitting": 2,
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Police_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 56,
+          "v": 283,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Police_0",
+          "fitting": 2,
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Police_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 388,
+          "v": 283,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Police_1",
+          "fitting": 3,
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Police_1:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 56,
+          "v": 557,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Police_1",
+          "fitting": 3,
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Police_1:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 388,
+          "v": 557,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        }
+      ],
+      "hardware": [
+        {
+          "id": "j:62bfc0d9-45ff-4908-addf-6fde38c36dbb:Dno_0:Pravy_0",
+          "jointId": "62bfc0d9-45ff-4908-addf-6fde38c36dbb",
+          "mate": "Dno_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:89a5fb19-c660-4881-91d9-90cea2606b58:Horni_0:Pravy_0",
+          "jointId": "89a5fb19-c660-4881-91d9-90cea2606b58",
+          "mate": "Horni_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Police_0:Pravy_0",
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Police_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Police_1:Pravy_0",
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Police_1",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "V001-D003",
+      "productId": "V001",
+      "product": "Korpus na kolíky",
+      "name": "Dno",
+      "group": "Korpus",
+      "key": "Dno_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 1,
+      "grain": "x",
+      "rotate": false,
+      "x": 18,
+      "y": 6,
+      "z": 80,
+      "w": 744,
+      "d": 456,
+      "h": 18,
+      "angle": 0,
+      "final": {
+        "w": 744,
+        "d": 456,
+        "h": 18
+      },
+      "core": {
+        "w": 744,
+        "d": 455,
+        "h": 18
+      },
+      "rough": {
+        "w": 744,
+        "d": 455,
+        "h": 18
+      },
+      "thicknessAxis": "z",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 744,
+          "length": 774
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "9179cce9-996f-450f-a084-fedb5ff5e37a",
+          "mate": "Levy_0",
+          "id": "j:9179cce9-996f-450f-a084-fedb5ff5e37a:Levy_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "9179cce9-996f-450f-a084-fedb5ff5e37a",
+          "mate": "Levy_0",
+          "id": "j:9179cce9-996f-450f-a084-fedb5ff5e37a:Levy_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 394,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "62bfc0d9-45ff-4908-addf-6fde38c36dbb",
+          "mate": "Pravy_0",
+          "id": "j:62bfc0d9-45ff-4908-addf-6fde38c36dbb:Pravy_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "62bfc0d9-45ff-4908-addf-6fde38c36dbb",
+          "mate": "Pravy_0",
+          "id": "j:62bfc0d9-45ff-4908-addf-6fde38c36dbb:Pravy_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 394,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        }
+      ],
+      "hardware": [],
+      "warnings": []
+    },
+    {
+      "id": "V001-D004",
+      "productId": "V001",
+      "product": "Korpus na kolíky",
+      "name": "Půda",
+      "group": "Korpus",
+      "key": "Horni_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 1,
+      "grain": "x",
+      "rotate": false,
+      "x": 18,
+      "y": 6,
+      "z": 902,
+      "w": 744,
+      "d": 456,
+      "h": 18,
+      "angle": 0,
+      "final": {
+        "w": 744,
+        "d": 456,
+        "h": 18
+      },
+      "core": {
+        "w": 744,
+        "d": 455,
+        "h": 18
+      },
+      "rough": {
+        "w": 744,
+        "d": 455,
+        "h": 18
+      },
+      "thicknessAxis": "z",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 744,
+          "length": 774
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "44739e00-3537-48a9-b9ac-7c089d4cbbc6",
+          "mate": "Levy_0",
+          "id": "j:44739e00-3537-48a9-b9ac-7c089d4cbbc6:Levy_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "44739e00-3537-48a9-b9ac-7c089d4cbbc6",
+          "mate": "Levy_0",
+          "id": "j:44739e00-3537-48a9-b9ac-7c089d4cbbc6:Levy_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 394,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "89a5fb19-c660-4881-91d9-90cea2606b58",
+          "mate": "Pravy_0",
+          "id": "j:89a5fb19-c660-4881-91d9-90cea2606b58:Pravy_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "89a5fb19-c660-4881-91d9-90cea2606b58",
+          "mate": "Pravy_0",
+          "id": "j:89a5fb19-c660-4881-91d9-90cea2606b58:Pravy_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 394,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        }
+      ],
+      "hardware": [],
+      "warnings": []
+    },
+    {
+      "id": "V001-D005",
+      "productId": "V001",
+      "product": "Korpus na kolíky",
+      "name": "Sokl",
+      "group": "Korpus",
+      "key": "Sokl_0",
+      "material": "Grafit",
+      "code": "ink",
+      "decor": "Grafit",
+      "quantity": 1,
+      "grain": "x",
+      "rotate": false,
+      "x": 0,
+      "y": 394,
+      "z": 0,
+      "w": 780,
+      "d": 18,
+      "h": 80,
+      "angle": 0,
+      "final": {
+        "w": 780,
+        "d": 18,
+        "h": 80
+      },
+      "core": {
+        "w": 780,
+        "d": 18,
+        "h": 80
+      },
+      "rough": {
+        "w": 780,
+        "d": 18,
+        "h": 80
+      },
+      "thicknessAxis": "y",
+      "irregular": false,
+      "bands": [],
+      "trims": {},
+      "operations": [],
+      "hardware": [],
+      "warnings": []
+    },
+    {
+      "id": "V001-D006",
+      "productId": "V001",
+      "product": "Korpus na kolíky",
+      "name": "Záda",
+      "group": "Korpus",
+      "key": "Zada_0",
+      "material": "Kronospan · HDF 6 mm",
+      "code": "mat_hdf-6",
+      "decor": "Přírodní",
+      "quantity": 1,
+      "grain": "z",
+      "rotate": false,
+      "x": 0,
+      "y": 0,
+      "z": 80,
+      "w": 780,
+      "d": 6,
+      "h": 840,
+      "angle": 0,
+      "final": {
+        "w": 780,
+        "d": 6,
+        "h": 840
+      },
+      "core": {
+        "w": 780,
+        "d": 6,
+        "h": 840
+      },
+      "rough": {
+        "w": 780,
+        "d": 6,
+        "h": 840
+      },
+      "thicknessAxis": "y",
+      "irregular": false,
+      "bands": [],
+      "trims": {},
+      "operations": [],
+      "hardware": [],
+      "warnings": []
+    },
+    {
+      "id": "V001-D007",
+      "productId": "V001",
+      "product": "Korpus na kolíky",
+      "name": "Police 1",
+      "group": "Korpus/Police",
+      "key": "Police_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 1,
+      "grain": "x",
+      "rotate": false,
+      "x": 18,
+      "y": 6,
+      "z": 354,
+      "w": 744,
+      "d": 444,
+      "h": 18,
+      "angle": 0,
+      "final": {
+        "w": 744,
+        "d": 444,
+        "h": 18
+      },
+      "core": {
+        "w": 744,
+        "d": 442,
+        "h": 18
+      },
+      "rough": {
+        "w": 744,
+        "d": 442,
+        "h": 18
+      },
+      "thicknessAxis": "z",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 2,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 744,
+          "length": 774
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Levy_0",
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Levy_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 56,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Levy_0",
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Levy_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 388,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Pravy_0",
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Pravy_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 56,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Pravy_0",
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Pravy_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 388,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        }
+      ],
+      "hardware": [],
+      "warnings": []
+    },
+    {
+      "id": "V001-D008",
+      "productId": "V001",
+      "product": "Korpus na kolíky",
+      "name": "Police 2",
+      "group": "Korpus/Police",
+      "key": "Police_1",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 1,
+      "grain": "x",
+      "rotate": false,
+      "x": 18,
+      "y": 6,
+      "z": 628,
+      "w": 744,
+      "d": 444,
+      "h": 18,
+      "angle": 0,
+      "final": {
+        "w": 744,
+        "d": 444,
+        "h": 18
+      },
+      "core": {
+        "w": 744,
+        "d": 442,
+        "h": 18
+      },
+      "rough": {
+        "w": 744,
+        "d": 442,
+        "h": 18
+      },
+      "thicknessAxis": "z",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 2,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 744,
+          "length": 774
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Levy_0",
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Levy_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 56,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Levy_0",
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Levy_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 388,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Pravy_0",
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Pravy_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 56,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Pravy_0",
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Pravy_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 388,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        }
+      ],
+      "hardware": [],
+      "warnings": []
+    }
+  ],
+  "external": [],
+  "products": [
+    {
+      "id": "V001",
+      "source": "fefcbabe-25d6-465f-9097-28cd168d8c16",
+      "name": "Korpus na kolíky",
+      "x": 450,
+      "y": 240,
+      "z": 0,
+      "angle": 0,
+      "mirror": true
+    }
+  ],
+  "bom": [
+    {
+      "id": "V001-D001",
+      "productId": "V001",
+      "product": "Korpus na kolíky",
+      "name": "Levý bok",
+      "group": "Korpus",
+      "key": "Levy_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 1,
+      "grain": "z",
+      "rotate": false,
+      "x": 762,
+      "y": 6,
+      "z": 80,
+      "w": 18,
+      "d": 456,
+      "h": 840,
+      "angle": 0,
+      "final": {
+        "w": 18,
+        "d": 456,
+        "h": 840
+      },
+      "core": {
+        "w": 18,
+        "d": 455,
+        "h": 840
+      },
+      "rough": {
+        "w": 18,
+        "d": 455,
+        "h": 840
+      },
+      "thicknessAxis": "x",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 840,
+          "length": 870
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "9179cce9-996f-450f-a084-fedb5ff5e37a",
+          "mate": "Dno_0",
+          "fitting": 0,
+          "id": "j:9179cce9-996f-450f-a084-fedb5ff5e37a:Dno_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "9179cce9-996f-450f-a084-fedb5ff5e37a",
+          "mate": "Dno_0",
+          "fitting": 0,
+          "id": "j:9179cce9-996f-450f-a084-fedb5ff5e37a:Dno_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 394,
+          "v": 9,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "44739e00-3537-48a9-b9ac-7c089d4cbbc6",
+          "mate": "Horni_0",
+          "fitting": 1,
+          "id": "j:44739e00-3537-48a9-b9ac-7c089d4cbbc6:Horni_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 62,
+          "v": 831,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "44739e00-3537-48a9-b9ac-7c089d4cbbc6",
+          "mate": "Horni_0",
+          "fitting": 1,
+          "id": "j:44739e00-3537-48a9-b9ac-7c089d4cbbc6:Horni_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 394,
+          "v": 831,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Police_0",
+          "fitting": 2,
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Police_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 56,
+          "v": 283,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Police_0",
+          "fitting": 2,
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Police_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 388,
+          "v": 283,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Police_1",
+          "fitting": 3,
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Police_1:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 56,
+          "v": 557,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Police_1",
+          "fitting": 3,
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Police_1:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 388,
+          "v": 557,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        }
+      ],
+      "hardware": [
+        {
+          "id": "j:9179cce9-996f-450f-a084-fedb5ff5e37a:Dno_0:Levy_0",
+          "jointId": "9179cce9-996f-450f-a084-fedb5ff5e37a",
+          "mate": "Dno_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:44739e00-3537-48a9-b9ac-7c089d4cbbc6:Horni_0:Levy_0",
+          "jointId": "44739e00-3537-48a9-b9ac-7c089d4cbbc6",
+          "mate": "Horni_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Police_0:Levy_0",
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Police_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Police_1:Levy_0",
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Police_1",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        }
+      ],
+      "warnings": [],
+      "ids": [
+        "V001-D001"
+      ]
+    },
+    {
+      "id": "V001-D002",
+      "productId": "V001",
+      "product": "Korpus na kolíky",
+      "name": "Pravý bok",
+      "group": "Korpus",
+      "key": "Pravy_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 1,
+      "grain": "z",
+      "rotate": false,
+      "x": 0,
+      "y": 6,
+      "z": 80,
+      "w": 18,
+      "d": 456,
+      "h": 840,
+      "angle": 0,
+      "final": {
+        "w": 18,
+        "d": 456,
+        "h": 840
+      },
+      "core": {
+        "w": 18,
+        "d": 455,
+        "h": 840
+      },
+      "rough": {
+        "w": 18,
+        "d": 455,
+        "h": 840
+      },
+      "thicknessAxis": "x",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 840,
+          "length": 870
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "62bfc0d9-45ff-4908-addf-6fde38c36dbb",
+          "mate": "Dno_0",
+          "fitting": 0,
+          "id": "j:62bfc0d9-45ff-4908-addf-6fde38c36dbb:Dno_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "62bfc0d9-45ff-4908-addf-6fde38c36dbb",
+          "mate": "Dno_0",
+          "fitting": 0,
+          "id": "j:62bfc0d9-45ff-4908-addf-6fde38c36dbb:Dno_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 394,
+          "v": 9,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "89a5fb19-c660-4881-91d9-90cea2606b58",
+          "mate": "Horni_0",
+          "fitting": 1,
+          "id": "j:89a5fb19-c660-4881-91d9-90cea2606b58:Horni_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 62,
+          "v": 831,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "89a5fb19-c660-4881-91d9-90cea2606b58",
+          "mate": "Horni_0",
+          "fitting": 1,
+          "id": "j:89a5fb19-c660-4881-91d9-90cea2606b58:Horni_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 394,
+          "v": 831,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Police_0",
+          "fitting": 2,
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Police_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 56,
+          "v": 283,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Police_0",
+          "fitting": 2,
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Police_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 388,
+          "v": 283,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Police_1",
+          "fitting": 3,
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Police_1:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 56,
+          "v": 557,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        },
+        {
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Police_1",
+          "fitting": 3,
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Police_1:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 388,
+          "v": 557,
+          "diameter": 8,
+          "depth": 12,
+          "through": false
+        }
+      ],
+      "hardware": [
+        {
+          "id": "j:62bfc0d9-45ff-4908-addf-6fde38c36dbb:Dno_0:Pravy_0",
+          "jointId": "62bfc0d9-45ff-4908-addf-6fde38c36dbb",
+          "mate": "Dno_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:89a5fb19-c660-4881-91d9-90cea2606b58:Horni_0:Pravy_0",
+          "jointId": "89a5fb19-c660-4881-91d9-90cea2606b58",
+          "mate": "Horni_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Police_0:Pravy_0",
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Police_0",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        },
+        {
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Police_1:Pravy_0",
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Police_1",
+          "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+          "code": "267.83.230",
+          "manufacturer": "Häfele",
+          "type": "dowel",
+          "category": "fastener",
+          "count": 2,
+          "unit": "ks"
+        }
+      ],
+      "warnings": [],
+      "ids": [
+        "V001-D002"
+      ]
+    },
+    {
+      "id": "V001-D003",
+      "productId": "V001",
+      "product": "Korpus na kolíky",
+      "name": "Dno",
+      "group": "Korpus",
+      "key": "Dno_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 2,
+      "grain": "x",
+      "rotate": false,
+      "x": 18,
+      "y": 6,
+      "z": 80,
+      "w": 744,
+      "d": 456,
+      "h": 18,
+      "angle": 0,
+      "final": {
+        "w": 744,
+        "d": 456,
+        "h": 18
+      },
+      "core": {
+        "w": 744,
+        "d": 455,
+        "h": 18
+      },
+      "rough": {
+        "w": 744,
+        "d": 455,
+        "h": 18
+      },
+      "thicknessAxis": "z",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 1,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 744,
+          "length": 774
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "9179cce9-996f-450f-a084-fedb5ff5e37a",
+          "mate": "Levy_0",
+          "id": "j:9179cce9-996f-450f-a084-fedb5ff5e37a:Levy_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "9179cce9-996f-450f-a084-fedb5ff5e37a",
+          "mate": "Levy_0",
+          "id": "j:9179cce9-996f-450f-a084-fedb5ff5e37a:Levy_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 394,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "62bfc0d9-45ff-4908-addf-6fde38c36dbb",
+          "mate": "Pravy_0",
+          "id": "j:62bfc0d9-45ff-4908-addf-6fde38c36dbb:Pravy_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 62,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "62bfc0d9-45ff-4908-addf-6fde38c36dbb",
+          "mate": "Pravy_0",
+          "id": "j:62bfc0d9-45ff-4908-addf-6fde38c36dbb:Pravy_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 394,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        }
+      ],
+      "hardware": [],
+      "warnings": [],
+      "ids": [
+        "V001-D003",
+        "V001-D004"
+      ]
+    },
+    {
+      "id": "V001-D005",
+      "productId": "V001",
+      "product": "Korpus na kolíky",
+      "name": "Sokl",
+      "group": "Korpus",
+      "key": "Sokl_0",
+      "material": "Grafit",
+      "code": "ink",
+      "decor": "Grafit",
+      "quantity": 1,
+      "grain": "x",
+      "rotate": false,
+      "x": 0,
+      "y": 394,
+      "z": 0,
+      "w": 780,
+      "d": 18,
+      "h": 80,
+      "angle": 0,
+      "final": {
+        "w": 780,
+        "d": 18,
+        "h": 80
+      },
+      "core": {
+        "w": 780,
+        "d": 18,
+        "h": 80
+      },
+      "rough": {
+        "w": 780,
+        "d": 18,
+        "h": 80
+      },
+      "thicknessAxis": "y",
+      "irregular": false,
+      "bands": [],
+      "trims": {},
+      "operations": [],
+      "hardware": [],
+      "warnings": [],
+      "ids": [
+        "V001-D005"
+      ]
+    },
+    {
+      "id": "V001-D006",
+      "productId": "V001",
+      "product": "Korpus na kolíky",
+      "name": "Záda",
+      "group": "Korpus",
+      "key": "Zada_0",
+      "material": "Kronospan · HDF 6 mm",
+      "code": "mat_hdf-6",
+      "decor": "Přírodní",
+      "quantity": 1,
+      "grain": "z",
+      "rotate": false,
+      "x": 0,
+      "y": 0,
+      "z": 80,
+      "w": 780,
+      "d": 6,
+      "h": 840,
+      "angle": 0,
+      "final": {
+        "w": 780,
+        "d": 6,
+        "h": 840
+      },
+      "core": {
+        "w": 780,
+        "d": 6,
+        "h": 840
+      },
+      "rough": {
+        "w": 780,
+        "d": 6,
+        "h": 840
+      },
+      "thicknessAxis": "y",
+      "irregular": false,
+      "bands": [],
+      "trims": {},
+      "operations": [],
+      "hardware": [],
+      "warnings": [],
+      "ids": [
+        "V001-D006"
+      ]
+    },
+    {
+      "id": "V001-D007",
+      "productId": "V001",
+      "product": "Korpus na kolíky",
+      "name": "Police 1",
+      "group": "Korpus/Police",
+      "key": "Police_0",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "code": "8685 SM",
+      "decor": "Sněhově bílá",
+      "quantity": 2,
+      "grain": "x",
+      "rotate": false,
+      "x": 18,
+      "y": 6,
+      "z": 354,
+      "w": 744,
+      "d": 444,
+      "h": 18,
+      "angle": 0,
+      "final": {
+        "w": 744,
+        "d": 444,
+        "h": 18
+      },
+      "core": {
+        "w": 744,
+        "d": 442,
+        "h": 18
+      },
+      "rough": {
+        "w": 744,
+        "d": 442,
+        "h": 18
+      },
+      "thicknessAxis": "z",
+      "irregular": false,
+      "bands": [
+        {
+          "edge": "y+",
+          "type": "ABS",
+          "material": "Ostermann ABS",
+          "code": "040.0020.",
+          "decor": "Bílá",
+          "color": "#f6f5f3",
+          "thickness": 2,
+          "width": 23,
+          "allowance": 30,
+          "trim": 0,
+          "netLength": 744,
+          "length": 774
+        }
+      ],
+      "trims": {},
+      "operations": [
+        {
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Levy_0",
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Levy_0:0",
+          "kind": "drill",
+          "face": "x+",
+          "u": 56,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "88ae8e17-411c-470a-aeed-f1369f1713e2",
+          "mate": "Levy_0",
+          "id": "j:88ae8e17-411c-470a-aeed-f1369f1713e2:Levy_0:1",
+          "kind": "drill",
+          "face": "x+",
+          "u": 388,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Pravy_0",
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Pravy_0:0",
+          "kind": "drill",
+          "face": "x-",
+          "u": 56,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        },
+        {
+          "jointId": "ada57d6b-cc66-4249-a55a-3dd57a163e8e",
+          "mate": "Pravy_0",
+          "id": "j:ada57d6b-cc66-4249-a55a-3dd57a163e8e:Pravy_0:1",
+          "kind": "drill",
+          "face": "x-",
+          "u": 388,
+          "v": 9,
+          "diameter": 8,
+          "depth": 20,
+          "through": false
+        }
+      ],
+      "hardware": [],
+      "warnings": [],
+      "ids": [
+        "V001-D007",
+        "V001-D008"
+      ]
+    }
+  ],
+  "hardware": [
+    {
+      "code": "267.83.230",
+      "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+      "type": "dowel",
+      "category": "fastener",
+      "manufacturer": "Häfele",
+      "unit": "ks",
+      "count": 16
+    }
+  ],
+  "edges": [
+    {
+      "code": "040.0020.",
+      "type": "ABS",
+      "material": "Ostermann ABS",
+      "decor": "Bílá",
+      "color": "#f6f5f3",
+      "thickness": 1,
+      "width": 23,
+      "quantity": 4,
+      "length": 3288
+    },
+    {
+      "code": "040.0020.",
+      "type": "ABS",
+      "material": "Ostermann ABS",
+      "decor": "Bílá",
+      "color": "#f6f5f3",
+      "thickness": 2,
+      "width": 23,
+      "quantity": 2,
+      "length": 1548
+    }
+  ],
+  "materials": [
+    {
+      "code": "8685 SM",
+      "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "decor": "Sněhově bílá",
+      "thickness": 18,
+      "quantity": 6,
+      "area": 2.0991359999999997,
+      "length": 0,
+      "rod": false
+    },
+    {
+      "code": "ink",
+      "material": "Grafit",
+      "decor": "Grafit",
+      "thickness": 18,
+      "quantity": 1,
+      "area": 0.0624,
+      "length": 0,
+      "rod": false
+    },
+    {
+      "code": "mat_hdf-6",
+      "material": "Kronospan · HDF 6 mm",
+      "decor": "Přírodní",
+      "thickness": 6,
+      "quantity": 1,
+      "area": 0.6552,
+      "length": 0,
+      "rod": false
+    }
+  ],
+  "cutting": {
+    "kerf": 3.2,
+    "width": 2800,
+    "height": 2070,
+    "sheets": [
+      {
+        "code": "8685 SM",
+        "material": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+        "decor": "Sněhově bílá",
+        "thickness": 18,
+        "width": 2800,
+        "height": 2070,
+        "utilization": 36.21697722567288,
+        "placements": [
+          {
+            "id": "V001-D001",
+            "x": 0,
+            "y": 0,
+            "w": 840,
+            "h": 455,
+            "rotated": true,
+            "first": "y"
+          },
+          {
+            "id": "V001-D002",
+            "x": 843.2,
+            "y": 0,
+            "w": 840,
+            "h": 455,
+            "rotated": true,
+            "first": "x"
+          },
+          {
+            "id": "V001-D003",
+            "x": 1686.4,
+            "y": 0,
+            "w": 744,
+            "h": 455,
+            "rotated": false,
+            "first": "x"
+          },
+          {
+            "id": "V001-D004",
+            "x": 0,
+            "y": 458.2,
+            "w": 744,
+            "h": 455,
+            "rotated": false,
+            "first": "x"
+          },
+          {
+            "id": "V001-D007",
+            "x": 0,
+            "y": 916.4000000000001,
+            "w": 744,
+            "h": 442,
+            "rotated": false,
+            "first": "y"
+          },
+          {
+            "id": "V001-D008",
+            "x": 0,
+            "y": 1361.6000000000001,
+            "w": 744,
+            "h": 442,
+            "rotated": false,
+            "first": "y"
+          }
+        ]
+      },
+      {
+        "code": "ink",
+        "material": "Grafit",
+        "decor": "Grafit",
+        "thickness": 18,
+        "width": 2800,
+        "height": 2070,
+        "utilization": 1.0766045548654244,
+        "placements": [
+          {
+            "id": "V001-D005",
+            "x": 0,
+            "y": 0,
+            "w": 780,
+            "h": 80,
+            "rotated": false,
+            "first": "y"
+          }
+        ]
+      },
+      {
+        "code": "mat_hdf-6",
+        "material": "Kronospan · HDF 6 mm",
+        "decor": "Přírodní",
+        "thickness": 6,
+        "width": 2800,
+        "height": 2070,
+        "utilization": 11.304347826086957,
+        "placements": [
+          {
+            "id": "V001-D006",
+            "x": 0,
+            "y": 0,
+            "w": 840,
+            "h": 780,
+            "rotated": true,
+            "first": "x"
+          }
+        ]
+      }
+    ],
+    "skipped": [],
+    "reasons": {}
+  },
+  "profile": {
+    "name": "Dílna",
+    "basis": "rough",
+    "delimiter": ";",
+    "decimal": ","
+  },
+  "formats": [
+    "json",
+    "csv",
+    "xlsx",
+    "pdf",
+    "dxf",
+    "step"
+  ],
+  "purchases": [
+    {
+      "kind": "sheet",
+      "code": "8685 SM",
+      "name": "Kronospan · Lamino DTDL · Sněhově bílá 18 mm · 8685 SM",
+      "decor": "Sněhově bílá",
+      "width": 2800,
+      "height": 2070,
+      "thickness": 18,
+      "unit": "ks",
+      "quantity": 1,
+      "ids": [
+        "V001-D001",
+        "V001-D002",
+        "V001-D003",
+        "V001-D004",
+        "V001-D007",
+        "V001-D008"
+      ]
+    },
+    {
+      "kind": "sheet",
+      "code": "ink",
+      "name": "Grafit",
+      "decor": "Grafit",
+      "width": 2800,
+      "height": 2070,
+      "thickness": 18,
+      "unit": "ks",
+      "quantity": 1,
+      "ids": [
+        "V001-D005"
+      ]
+    },
+    {
+      "kind": "sheet",
+      "code": "mat_hdf-6",
+      "name": "Kronospan · HDF 6 mm",
+      "decor": "Přírodní",
+      "width": 2800,
+      "height": 2070,
+      "thickness": 6,
+      "unit": "ks",
+      "quantity": 1,
+      "ids": [
+        "V001-D006"
+      ]
+    },
+    {
+      "kind": "tape",
+      "code": "040.0020.",
+      "name": "Ostermann ABS",
+      "decor": "Bílá",
+      "type": "ABS",
+      "color": "#f6f5f3",
+      "width": 23,
+      "thickness": 1,
+      "unit": "m",
+      "quantity": 3.288,
+      "ids": [
+        "V001-D001",
+        "V001-D002",
+        "V001-D003",
+        "V001-D004"
+      ]
+    },
+    {
+      "kind": "fastener",
+      "code": "267.83.230",
+      "name": "Dřevěný kolík drážkovaný 8 × 30 mm",
+      "manufacturer": "Häfele",
+      "type": "dowel",
+      "unit": "ks",
+      "quantity": 16,
+      "ids": [
+        "V001-D001",
+        "V001-D002"
+      ]
+    },
+    {
+      "kind": "tape",
+      "code": "040.0020.",
+      "name": "Ostermann ABS",
+      "decor": "Bílá",
+      "type": "ABS",
+      "color": "#f6f5f3",
+      "width": 23,
+      "thickness": 2,
+      "unit": "m",
+      "quantity": 1.548,
+      "ids": [
+        "V001-D007",
+        "V001-D008"
+      ]
+    }
+  ]
+}
