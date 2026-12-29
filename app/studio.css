@@ -1,0 +1,60 @@
+/* Workbench additions for Dílna 1.5 */
+#tools .construct{color:#ffd39e;background:#f3b47210;border:1px solid #eeb36c60;font-weight:600;min-height:31px}
+#tools .construct:hover{background:#efb16c26;border-color:var(--accent)}
+#treeSearch{margin:6px 10px 0;padding:5px 8px;flex-shrink:0}
+#treeTitle{gap:4px;padding-inline:12px 6px}
+#treeTitle>button{padding-inline:3px}
+#treeTitle>button>i{width:15px}
+.branch>i{opacity:.68}
+.branch.active{box-shadow:inset 2px 0 #f2b673}
+#tree .branch:hover{background-color:#ffffff09}
+#inspector .name{letter-spacing:.1px}
+#inspector summary>i{color:#d5ae80}
+#inspector summary:hover>i{color:#ffcb90}
+#inspector .block:has([data-act=editBuilder]){padding-top:3px;border-top:0}
+#inspector .row:has([data-act=editBuilder]){margin-top:5px}
+#inspector .field:focus-within>span:first-child{color:#f3c595}
+#inspector input[type=number],.reportGrid,footer{font-variant-numeric:tabular-nums}
+#left,#right{max-width:32vw}
+#inspector button{min-width:0}
+#inspector .row button span{overflow:hidden;text-overflow:ellipsis}
+body.compact #inspector :is(details,.block){padding:9px 12px}
+body.compact #inspector summary{margin-inline:-12px}
+body.compact #inspector .field{margin-block:4px}
+body.compact #inspector :is(input:not([type=checkbox]),select,button){min-height:25px;padding-block:3px}
+body.compact .branch button{min-height:22px;padding-block:2px}
+body.compact .card{min-height:90px}
+body.compact #cards .card svg{height:51px}
+body.compact :is(header,nav,.asideTitle){height:39px}
+#dialog:has(.dockForm){width:536px}
+.dockForm details,.workspaceForm details{padding-inline:0;border-bottom:0;padding-bottom:0}
+.dockForm summary,.workspaceForm summary{margin-inline:0;padding-inline:0}
+.dockForm .row{margin-top:12px}
+.dockForm input,.dockForm select{min-width:0}
+#dialog:has(.report){width:min(1220px,94vw);max-width:94vw}
+.report .field{width:min(480px,95%)}
+.reportStats{font-size:14px;color:#f5bf83;margin:12px 0}
+.reportGrid{max-height:53vh;overflow:auto;user-select:text;border-radius:6px;background:#1a1d23}
+.reportGrid table{width:100%;border-spacing:0;font-size:12px;text-align:right}
+.reportGrid tr:nth-child(even){background:#ffffff04}
+.reportGrid tr:hover{background:#f6bf7410}
+.reportGrid :is(td,th){padding:7px 10px;border-bottom:1px solid #363b42;white-space:nowrap}
+.reportGrid th{position:sticky;top:0;background:#30353e;font-weight:600}
+.reportGrid :is(td,th):nth-child(-n+2),.reportGrid :is(td,th):nth-child(4){text-align:left}
+.report .subtle{margin-top:12px}
+.detailSheet svg+svg{margin-top:12px}
+#popup{max-height:calc(100vh - 12px);overflow:auto}
+@media(max-width:1240px){#tools{gap:2px;padding:0 6px}#tools .divider{margin:0 2px}#tools button{padding-inline:5px}}
+@media(max-width:1170px){#tools .construct span{display:inline}#treeTitle>i{display:none}}
+@media(max-width:960px){#tools .construct span{display:none}header .brand{margin-right:3px}#title{max-width:18vw}}
+@media(max-height:760px){#treeSearch:not([hidden])+#tree{height:16vh}}
+#inspector .row button.tight{flex:0 0 29px}
+#inspector .field:has(input:disabled)>span:first-child{color:#dcb78d}
+#inspector input:disabled{opacity:.72}
+#inspector .field:has(input:disabled){cursor:help}
+/* Keep the viewport opaque during resize and position labels without layout. */
+#viewport,#viewport canvas{background:#282e37}
+#dimensions span{left:0;top:0}
+.sheet,#sheet{position:relative}
+.movingRows{position:absolute;inset:0;padding:inherit;contain:strict;pointer-events:none;will-change:transform}
+.movingRows *{pointer-events:none}

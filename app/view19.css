@@ -1,0 +1,16 @@
+/* Compact camera controls use the same warm active colour as the view tabs. */
+#orientation{width:93px;height:103px;top:7px;right:9px;display:grid;grid-template-rows:minmax(0,1fr) 21px;justify-items:center;pointer-events:none}
+#orientation .view19Cube{width:100%;height:100%;font-size:9.4px;font-weight:600;cursor:grab;touch-action:none;pointer-events:auto}
+#orientation .view19Cube path{fill:#4a5260;stroke:#9aa8b9;stroke-width:.95;stroke-linejoin:round;cursor:pointer}
+#orientation .view19Cube [data-face=top] path{fill:#667384}
+#orientation .view19Cube :is([data-face=left],[data-face=right]) path{fill:#3c4552}
+#orientation .view19Cube path[aria-pressed=true]{fill:#704e2d;stroke:var(--accent);stroke-width:1.55}
+#orientation .view19Cube path:is(:hover,:focus-visible){fill:#8a6138;stroke:#ffcf95;outline:none}
+#orientation .view19Cube text{pointer-events:none;fill:#f4f6fb}
+#orientation .view19Cube.orbit,#orientation .view19Cube.orbit path{cursor:grabbing}
+#orientation .view19Mode{pointer-events:auto;background:#1c2028ec;border:1px solid #49515d;min-height:0;padding:1px 6px;font-size:10.7px;font-weight:500;line-height:1;color:#e3e7ed;gap:6px;border-radius:5px}
+#orientation .view19Mode::before{content:'';width:8px;height:8px;border:1px solid var(--accent);border-radius:1px;transform:perspective(10px) rotateY(-26deg)}
+#orientation .view19Mode[data-ortho=true]::before{transform:none}
+#orientation .view19Mode:hover{background:#44382d;border-color:#a37a4d;color:#ffd299}
+@media(max-height:760px){#orientation{height:81px;grid-template-rows:minmax(0,1fr) 18px;top:5px}}
+@media(max-width:1170px){#orientation{right:4px;width:86px}}

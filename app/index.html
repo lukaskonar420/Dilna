@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' qrc: data: blob:; script-src 'self' qrc: 'nonce-dilna'; connect-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dílna 3.2.0 Professional</title>
+<style>html{background:#191c21}#splash{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:12px;background:#191c21;color:#b4bdc8;z-index:300;font:14px 'Segoe UI',sans-serif}#splash strong{font-size:25px;color:#e9ebee}</style>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="template.css">
+<link rel="stylesheet" href="builder.css">
+<link rel="stylesheet" href="builder3d.css">
+<link rel="stylesheet" href="machining30.css">
+<link rel="stylesheet" href="studio30.css">
+<link rel="stylesheet" href="workshop31.css">
+<link rel="stylesheet" href="make30.css">
+<link rel="stylesheet" href="workbench.css">
+<link rel="stylesheet" href="audit20.css">
+<link rel="stylesheet" href="view19.css">
+<link rel="icon" href="logo.svg">
+<script type="importmap" nonce="dilna">{"imports":{"three":"./three/build/three.module.js","three/addons/":"./three/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="splash"><img src="logo.svg" width="60" height="60"><strong>Dílna 3.2.0 Professional</strong><span>Načítám místnost a materiály…</span></div>
+<header>
+ <div class="brand"><img src="logo.svg"><strong>Dílna</strong></div>
+ <button data-act="file" id="file">Soubor <i data-icon="chevron-down"></i></button>
+ <button data-act="save" title="Uložit · Ctrl+S"><i data-icon="save"></i></button>
+ <span class="divider"></span>
+ <button data-act="undo" title="Zpět · Ctrl+Z"><i data-icon="undo-2"></i></button><button data-act="redo" title="Znovu · Ctrl+Y"><i data-icon="redo-2"></i></button>
+ <span class="spacer"></span><button id="title" data-act="rename" title="Přejmenovat projekt"></button><span class="spacer"></span>
+ <button id="commandButton" data-act="commands" title="Vyhledat nástroj nebo objekt · Ctrl+K"><i data-icon="search"></i><span>Najít příkaz</span><kbd>Ctrl K</kbd></button>
+ <button data-act="workspace" title="Pracovní prostředí a grafika"><i data-icon="settings-2"></i></button>
+ <button data-act="help" title="Návod · F1"><i data-icon="circle-help"></i></button>
+ <button data-act="production" title="Kusovník, materiál, kování, nářez a výrobní export"><i data-icon="layers-3"></i>Výroba</button>
+ <button data-act="export"><i data-icon="share"></i>Export</button>
+ <button class="primary" data-act="render"><i data-icon="camera"></i>Vizualizace</button>
+</header>
+<nav id="tools"></nav>
+<main>
+ <aside id="left">
+  <div class="asideTitle"><b>Knihovna</b><span class="spacer"></span><button class="catalogueLink" data-act="catalogue" title="Celý katalog nábytku · K"><i data-icon="layout-grid"></i>Katalog</button><button data-act="manage" title="Vlastní knihovna a import"><i data-icon="folder-input"></i></button></div>
+  <div id="libraryTabs"  class="tabs"></div>
+  <div class="search"><i data-icon="search"></i><input id="search" type="search" placeholder="Hledat v knihovně…" autocomplete="off"></div>
+  <div id="category"></div>
+  <div class="scroll" id="cards"></div>
+  <div class="asideTitle" id="treeTitle"><i data-icon="layers-3"></i><b>Strom projektu</b><span id="objectCount" class="count"></span><span class="spacer"></span><button data-act="foldTree" title="Sbalit nebo rozbalit všechny skupiny"><i data-icon="list-tree"></i></button><button data-act="filterTree" title="Najít ve stromu · Ctrl+F"><i data-icon="search"></i></button><button data-act="tree" title="Rozbalit nebo skrýt strom"><i data-icon="chevrons-up-down"></i></button></div>
+  <input id="treeSearch" type="search" hidden placeholder="Objekt nebo skupina…" autocomplete="off">
+  <div class="scroll" id="tree"></div>
+ </aside>
+ <div class="grip left"></div>
+ <section id="workspace">
+   <div id="viewport"><div id="dimensions"></div></div>
+   <div id="flat"><div id="sheet"></div></div>
+   <div id="views" class="floatbar"></div>
+   <div id="orientation"></div>
+   <div id="viewTools" class="floatbar"></div>
+   <div id="viewStatus"></div>
+   <div id="mini">
+    <article><div class="miniLabel">Půdorys <button data-act="plan" title="Zvětšit půdorys"><i data-icon="maximize-2"></i></button></div><div class="sheet" id="plan"></div></article>
+    <article><div class="miniLabel">Nárys <button data-act="front" title="Zvětšit nárys"><i data-icon="maximize-2"></i></button></div><div class="sheet" id="front"></div></article>
+   </div>
+   <div id="toast" hidden></div>
+   <div id="progress" hidden></div>
+ </section>
+ <div class="grip right"></div>
+ <aside id="right">
+  <div class="asideTitle"><b id="propertyTitle">Vlastnosti</b><span class="spacer"></span><button data-act="right" title="Skrýt panel"><i data-icon="panel-right-close"></i></button></div>
+  <div class="scroll" id="inspector"></div>
+ </aside>
+</main>
+<footer><span class="dot"></span><span id="status">Připravuji scénu…</span><span class="spacer"></span><span id="coords"></span><span class="divider"></span><button data-act="audit" title="Kontrola projektu, dílce a výrobky" id="issues"></button><span class="divider"></span>mm</footer>
+<div id="popup" hidden></div>
+<dialog id="commands" aria-label="Příkazy a objekty">
+  <div class="lookup"><i data-icon="search"></i><input id="query" type="search" autocomplete="off" placeholder="Hledejte příkaz, výrobek nebo pohled…" role="combobox" aria-label="Najít v Dílně" aria-controls="matches" aria-expanded="true"><kbd>Esc</kbd></div>
+  <div id="matches" role="listbox"></div>
+  <div class="tips"><kbd>↑ ↓</kbd> Výběr <kbd>Enter</kbd> Potvrdit <span id="matchCount"></span></div>
+</dialog>
+<dialog id="dialog"></dialog><dialog id="catalogue"></dialog><dialog id="examples" aria-label="Ukázkové projekty"></dialog>
+<script type="module" src="editor.js"></script>
+</body></html>

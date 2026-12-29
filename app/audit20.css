@@ -1,0 +1,36 @@
+#dialog:has(.audit20){width:min(876px,94vw);max-width:94vw;max-height:92vh}
+#dialog:has(.audit20) h2{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.audit20{font-variant-numeric:tabular-nums}
+.auditTotals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-radius:8px;overflow:hidden;background:var(--card)}
+.auditTotals>div{display:grid;gap:3px;padding:12px 14px;border-right:1px solid var(--border)}
+.auditTotals>div:last-child{border:0}
+.auditTotals strong{font-size:21px;font-weight:600;line-height:1.15}
+.auditTotals span,.auditBottom span,.auditRow span{font-size:12px;color:var(--muted)}
+.audit20 .subtle{margin:8px 0 12px}
+.auditBar,.auditBottom,.auditPages,.auditEmpty{display:flex;align-items:center;gap:8px}
+.auditBar{flex-wrap:wrap;margin-bottom:8px}
+.auditBar input{width:180px;margin-left:auto}
+.auditBar [aria-pressed=true]{color:var(--accent);background:#f1b57220}
+.auditBar b{font-size:12px;font-weight:600}
+.auditResults{max-height:min(396px,39vh);overflow:auto;border-radius:7px;background:#191c21;border:1px solid var(--border)}
+.auditResults h3{margin:0;padding:7px 12px;font-size:12px;letter-spacing:.15px;background:#30343b;color:var(--accent);font-weight:600}
+.auditRow{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:16px;align-items:center;padding:10px 12px}
+.auditRow+.auditRow{border-top:1px solid #ffffff0d}
+.auditRow:hover{background:#ffffff04}
+.auditRow>div{display:grid;gap:3px;overflow-wrap:anywhere;line-height:1.4;user-select:text}
+.auditRow strong{font-weight:600}
+.auditRow small{font-size:11px;color:#a6b8bf}
+.auditRow button{font-size:12px}
+.auditRow button i{width:14px;height:14px}
+.auditEmpty{justify-content:center;min-height:104px;color:var(--text);padding:16px}
+.auditEmpty i{color:#92c6ac}
+.auditPages{position:sticky;bottom:0;justify-content:center;padding:4px 10px;background:var(--card);border-top:1px solid var(--border)}
+.auditPages span{min-width:120px;font-size:12px;text-align:center;color:var(--muted)}
+.auditBottom{justify-content:space-between;border-top:1px solid var(--border);padding-top:10px}
+#dialog:has(.audit20) .actions{margin-top:8px}
+@media(max-height:730px){
+  .auditTotals>div{padding-block:8px}
+  .auditTotals strong{font-size:18px}
+  .audit20 .subtle{margin:5px 0}
+  .auditResults{max-height:32vh}
+}

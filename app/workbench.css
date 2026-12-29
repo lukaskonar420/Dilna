@@ -1,0 +1,37 @@
+/* Workbench and keyboard finder */
+:root{--base:#171b20;--panel:#20252d;--card:#292f39;--border:#39414c;--muted:#b6c0cd;--faint:#9ba8b8;--accent:#f4b76b}
+body{font-family:"Segoe UI Variable Text","Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+header{background:#191d24}
+header .brand{letter-spacing:-.4px}
+#commandButton{min-width:180px;justify-content:flex-start;background:#252b34;border:1px solid var(--border);color:#cbd4df;gap:12px}
+#commandButton:hover{border-color:#788290}
+#commandButton kbd,#commands kbd{font:11px "Segoe UI",sans-serif;color:#c5cfda;border:1px solid #49515d;border-radius:4px;padding:1px 5px}
+#commandButton kbd{margin-left:auto}
+#commands{padding:0;width:min(620px,85vw);max-height:76vh;overflow:hidden;border:1px solid #505969;border-radius:12px;margin:12vh auto auto;background:#222832;color:var(--text);box-shadow:0 24px 70px #08090cbc}
+#commands .lookup,#commands .tips{display:flex;align-items:center;gap:12px;padding:12px 18px}
+#commands .lookup{border-bottom:1px solid var(--border);color:var(--accent)}
+#commands #query{font-size:17px;background:none;border:none;outline:none;color:var(--text);flex:1}
+#matches{padding:7px;overflow:auto;max-height:51vh}
+#matches button{display:flex;height:42px;width:100%;padding:0 14px;gap:12px;justify-content:flex-start;text-align:left}
+#matches span{flex:1;overflow:hidden;text-overflow:ellipsis}
+#matches small,.tips,#matches p{font-size:12px;color:var(--muted)}
+#matches p{margin:18px}
+#matches button[aria-selected=true]{background:#f4b76b20;color:var(--accent)}
+#commands .tips{border-top:1px solid var(--border)}
+#commands #matchCount{margin-left:auto}
+#left .asideTitle,#right .asideTitle{font-size:14px}
+#inspector .field>span:first-child,.card .label{font-size:12px}
+#inspector input:focus,#inspector select:focus{border-color:var(--accent);box-shadow:0 0 0 2px #f4b76b24}
+#tree .branch.active{box-shadow:inset 2px 0 var(--accent)}
+#tree .branch>button:first-child{min-height:28px;font-size:12px}
+#treeTitle{gap:4px}
+#treeTitle button{padding:4px;min-width:22px}
+#cards .card:hover{border-color:#b7844e;background:#373b41}
+#tools .quickLayout{color:#e5e9ef}
+#tools .quickLayout:disabled{opacity:.45}
+#tools .quickLayout:not(:disabled):hover{background:#f4b76b20;color:var(--accent)}
+#title{max-width:28vw}
+@media(min-width:1500px){body{font-size:14px}#tools button{padding:6px 11px}#inspector .field>span:first-child,.card .label{font-size:13px}}
+@media(max-width:1410px){#commandButton{min-width:0}#commandButton kbd{display:none}#title{max-width:23vw}}
+@media(max-width:1340px){#tools .quickLayout span{display:none}#commandButton span{display:none}}
+@media(max-width:1100px){#tools .quickLayout{display:none}#title{max-width:18vw}}

@@ -1,0 +1,125 @@
+#make30{width:min(1460px,96vw);height:min(880px,94vh);max-width:98vw;max-height:97vh;padding:0;overflow:hidden;background:var(--base);border:1px solid #494d55}
+#make30[open]{display:flex;flex-direction:column}
+#make30 :is(.mkBar,.mkFoot,.mkTabs,.mkTotals,.mkFields,.mkCol){display:flex;align-items:center;gap:8px}
+#make30 .mkHeader,#make30 .mkFoot{padding:10px 18px;background:var(--panel);border-bottom:1px solid var(--border)}
+#make30 h2{font-size:17px;margin:0 12px 0 0}
+#make30 h3{margin:17px 0 9px;font-size:13px;font-weight:600}
+#make30 h3:first-child{margin-top:0}
+#make30 .mkHeader i,#make30 b,#make30 strong{color:var(--accent)}
+#make30 .mkBar select{width:auto;max-width:45vw}
+#make30 .mkFoot{border-top:1px solid var(--border);border-bottom:none;justify-content:space-between}
+#make30 .mkFoot output{overflow-wrap:anywhere;max-height:58px;overflow:auto;color:var(--muted)}
+#make30 .mkFoot .warn{color:#ffcb86}
+#make30 .mkBody{display:grid;grid-template-columns:clamp(268px,22vw,312px) minmax(0,1fr);min-height:0;flex:1}
+#make30 aside{padding:16px;background:var(--panel);border-right:1px solid var(--border)}
+#make30 section{display:flex;flex-direction:column;min-width:0;min-height:0}
+#make30 .mkTotals{padding:14px 16px 5px;gap:22px;color:var(--muted)}
+#make30 strong{font-size:19px;margin-right:3px}
+#make30 .mkTabs{padding:5px 14px;flex-wrap:wrap;gap:3px}
+#make30 .mkTabs button.active{background:#ffbc6021;color:var(--accent)}
+#make30 .mkList{flex:1;padding:0 16px 8px;position:relative;min-height:0}
+#make30 table{border-collapse:separate;border-spacing:0;width:100%;font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+#make30 td,#make30 th{padding:8px 9px;text-align:left;border-bottom:1px solid var(--border)}
+#make30 th{position:sticky;top:0;background:#303640;color:#e5e9f1}
+#make30 tr:hover td{background:#ffffff09}
+#make30 label{font-size:12px;display:flex;align-items:center;gap:5px;min-width:0}
+#make30 label:has(>span){flex-direction:column;align-items:stretch;margin-bottom:7px;flex:1}
+#make30 label>span,#make30 p{color:var(--muted);font-size:12px;line-height:1.55}
+#make30 .mkFormats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#make30 .mkProfile{padding-top:10px}
+#make30 details{margin:12px 0}
+#make30 summary{cursor:pointer;padding:7px 0}
+#make30 .mkCol{margin:4px 0;justify-content:space-between}
+#make30 .mkCol>input{width:53%}
+#make30 .mkSheet{display:block;width:100%;height:clamp(260px,48vh,540px);margin:14px auto;background:#13161a;border:1px solid var(--border)}
+#make30.mkBusy{pointer-events:none;cursor:progress}
+#make30.mkBusy .mkBody{opacity:.6}
+@media(max-width:1180px){header #commandButton span,header #commandButton kbd{display:none}}
+
+#make30 .mkBody.mkWide{grid-template-columns:minmax(0,1fr)}
+#make30 .mkBody aside>*{flex-shrink:0}
+#make30 .mkBody aside{overflow-x:hidden}
+#make30 .mkHeader select{width:clamp(210px,28vw,440px);text-overflow:ellipsis}
+#make30 .mkHeader h2{flex:none}
+#make30 .mkHeader button{font-size:12px}
+#make30 .mkHeader button i{color:inherit}
+#make30 .mkTabs button{font-size:12.5px;padding:5px 8px}
+#make30 .mkTabs button[data-make=shop]{margin-left:auto}
+#make30 .mkTabs button.active{box-shadow:inset 0 0 0 1px #ffbc6030}
+#make30 .mkTabs i{width:15px;height:15px}
+#make30 .mkBrowse,#make30 .mkDetail{min-height:0;flex:1;display:flex;flex-direction:column}
+#make30 .mkTools,#make30 .mkPages,#make30 .mkTitle{display:flex;align-items:center;gap:10px}
+#make30 .mkTools{margin:5px 16px 12px;flex-wrap:wrap}
+#make30 .mkTools>label:first-child{position:relative;flex:1;max-width:386px;min-width:145px}
+#make30 .mkTools input[type=search]{padding-left:32px}
+#make30 .mkTools i[data-icon=search]{position:absolute;left:8px;pointer-events:none;color:var(--muted)}
+#make30 .mkTools select{width:auto;min-width:120px;max-width:33%;text-overflow:ellipsis}
+#make30 .mkTools [name=part31]{max-width:48%}
+#make30 .mkTools label.mkGroup{flex:none;margin-left:4px;gap:7px}
+#make30 .mkTools button{font-size:12px}
+#make30 .mkPages{min-height:40px;padding:0 16px;color:var(--muted);font-size:12px;border-top:1px solid var(--border)}
+#make30 .mkPages [role=status]{font-variant-numeric:tabular-nums}
+#make30 .mkPages button{padding:3px 6px;min-height:25px}
+#make30 .mkList p{margin:0 0 10px}
+#make30 .mkList .mkEmpty{margin:30px 0;text-align:center}
+#make30 .mkGrid th{padding:0}
+#make30 .mkGrid th button{width:100%;border-radius:0;font:inherit;color:inherit;justify-content:flex-start;min-height:34px}
+#make30 .mkGrid th:not([aria-sort=none]){color:var(--accent)}
+#make30 .mkGrid th:first-child{z-index:2;left:0}
+#make30 .mkGrid tbody td:first-child{position:sticky;left:0;background:#1f242b;max-width:238px}
+#make30 tbody td{user-select:text}
+#make30 .mkGrid tbody tr:hover td:first-child{background:#282e36}
+#make30 .mkGrid tbody td:first-child button{max-width:100%;overflow:hidden;justify-content:flex-start}
+#make30 .mkGrid tbody td:nth-child(2){max-width:265px;white-space:normal;overflow-wrap:anywhere;min-width:120px}
+#make30 td button{font:inherit;min-height:18px;padding:0;color:#b1d6e5}
+#make30 tr:is([data-line],[data-oprow]),#make30 .mkSheet [data-part]{cursor:pointer}
+#make30 .mkSheet [data-part]:hover rect{stroke:var(--accent);stroke-width:6;fill:#ffd794}
+#make30 .mkSheet .mkDim{opacity:.26}
+#make30 .mkGrid tr.mkIssue td:first-child button,#make30 .mkNotice{color:#ffcb86}
+#make30 .mkSkipped{margin:8px 0;padding:0 12px;background:#282722;border-radius:6px;color:#ffcb86}
+#make30 .mkSkipped summary{margin:0}
+#make30 .mkMapBar b{font-size:12px}
+#make30 .mkMapBar select{max-width:56%}
+#make30 .mkColor{width:13px;height:13px;vertical-align:-2px;box-shadow:inset 0 0 0 1px #ffffff38;border-radius:3px;display:inline-block;margin-right:5px;flex:none}
+#make30 .mkPart{flex:1;min-height:0;margin:0 16px 10px;padding:0 5px 12px;user-select:text}
+#make30 .mkPart h2{font-size:16px;flex:1;overflow-wrap:anywhere}
+#make30 .mkPart h3{color:var(--accent)}
+#make30 .mkPart .mkTitle{margin:0 0 10px;min-height:31px}
+#make30 .mkVisual{display:grid;grid-template-columns:minmax(290px,1.8fr) minmax(220px,1fr);gap:14px}
+#make30 .mkVisual dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-content:start;margin:8px 0;font-size:12.5px}
+#make30 .mkVisual dd{margin:0;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+#make30 .mkVisual dt{color:var(--muted)}
+#make30 .mkDrawing{border-radius:8px;padding:10px;border:1px solid var(--border);background:#13161a}
+#make30 .mkDrawing svg{display:block;width:100%;height:clamp(175px,31vh,340px);font:11px 'Segoe UI',sans-serif}
+#make30 .mkDrawing .mkMarked{stroke:var(--accent);fill:#ffb1465c;stroke-width:2}
+#make30 tr.mkMarked td{background:#ffbc6021}
+#make30 .mkDrawing select{max-width:210px}
+#make30 .mkRod{text-align:center;padding:43px 16px}
+#make30 .mkRod span{display:block;margin-bottom:15px;height:22px;border-radius:10px;background:linear-gradient(#637883,#9db7c2,#425461)}
+#make30 input[aria-invalid=true]{border-color:#fa987b;outline:1px solid #fa987b}
+#make30 .mkGrid{user-select:text}
+#make30 .mkFoot .spacer{flex:1}
+@media(max-height:700px){
+  #make30 .mkHeader,#make30 .mkFoot{padding:6px 14px}
+  #make30 .mkTotals{padding:6px 16px 2px}
+  #make30 .mkTools{margin:1px 16px 7px}
+  #make30 .mkSheet{height:clamp(164px,34vh,262px)}
+}
+@media(max-width:1110px){
+  #make30 .mkTabs button{padding:4px 6px;font-size:12px}
+  #make30 .mkVisual{grid-template-columns:minmax(245px,1.45fr) minmax(195px,1fr)}
+}
+
+#make30 [hidden]{display:none!important}
+#make30 .review32{padding:20px 24px;min-width:0;overflow:auto;line-height:1.55}
+#make30 .review32 p{margin:5px 0 12px}
+#make30 .revTop,#make30 .revCounts{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#make30 .revTop code{font-size:12px;color:var(--muted)}
+#make30 .revCounts{margin:15px 0;border-block:1px solid var(--border);padding:10px 0;column-gap:20px}
+#make30 .revCounts div{white-space:nowrap}
+#make30 .revTable{overflow:auto;max-height:46vh}
+#make30 .revIssue{display:grid;grid-template-columns:clamp(125px,25%,240px) 1fr;width:100%;text-align:left;height:auto;white-space:normal;line-height:1.5;padding:9px 6px;border-bottom:1px solid var(--border);overflow-wrap:anywhere}
+#make30 .stop{color:#ffb198}
+#make30 .revIssue:hover,#make30 [data-make=review].active{background:#ffbc6021}
+#make30 .mkHeader{flex-wrap:wrap}
+#make30 .stock32 label{overflow-wrap:anywhere}

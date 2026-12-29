@@ -1,0 +1,98 @@
+.mcPanel {
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  min-width:0;
+  font-variant-numeric:tabular-nums;
+  container-type:inline-size;
+}
+.mcPanel .mcRow,.mcPanel .mcHead,.mcPanel .mcAxes,.mcPanel .mcSizes>div {
+  display:flex;
+  min-width:0;
+  gap:6px;
+  align-items:end;
+}
+.mcPanel .mcRow>*,.mcPanel .mcHead>span {flex:1;min-width:0}
+.mcPanel .mcRow>button:not(:only-child) {flex:0 1 auto}
+.mcPanel .mcRow>button.primary {flex:1}
+.mcPanel .mcHead,.mcPanel .mcAxes,.mcPanel .mcSizes>div {
+  align-items:center;
+  justify-content:space-between;
+}
+.mcPanel .mcHead {font-weight:600}
+.mcPanel .mcAxes,.mcPanel .mcSizes {font-size:11.5px;color:var(--muted)}
+.mcPanel .mcAxes b {color:#b0d7dc}
+.mcPanel .mcSizes b {font-weight:500;color:var(--text);flex:none}
+.mcPanel .mcSizes>div {margin:3px 0}
+.mcPanel .mcSizes>div>span {overflow-wrap:anywhere}
+.mcPanel .mcSizes>b {display:block;margin:4px 0 2px;color:var(--accent)}
+.mcPanel .mcEdgeList {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}
+.mcPanel .mcEdgeList button {font-size:11.5px;font-weight:500;justify-content:start;padding:4px}
+.mcPanel .mcEdgeList,.mcPanel .mcHole,.mcPanel details {
+  background:#1b1f26;
+  border:1px solid var(--border);
+  border-radius:7px;
+  padding:5px;
+  margin:0;
+}
+.mcPanel .mcHole {display:grid;gap:6px;padding:8px}
+.mcPanel details {padding:0 8px}
+.mcPanel details[open] {padding-bottom:8px}
+.mcPanel details[open]>*+* {margin-top:5px}
+.mcPanel details>summary {margin:0 -8px;padding:7px 8px;color:#d3d9e2;font-weight:500}
+.mcPanel label {display:block;min-width:0}
+.mcPanel label span {display:block;font-size:11.5px;color:#c1c8d3;margin-bottom:3px}
+.mcPanel input,.mcPanel select {width:100%;text-overflow:ellipsis;min-width:0}
+.mcPanel input[type=text] {font:13px Consolas,monospace}
+.mcPanel :is(input,select,button):focus-visible {outline:1.5px solid var(--accent)}
+.mcPanel input[type=checkbox] {width:15px;margin:0}
+.mcPanel label.mcToggle {display:flex;align-items:center;gap:6px;min-height:30px;font-size:12px}
+.mcPanel button {font-size:12px;min-height:28px;white-space:normal;line-height:1.3}
+.mcPanel .mcHead button,.mcPanel .mcPoint button {padding:3px;min-height:24px;min-width:22px}
+.mcPanel .mcPoint {display:grid;grid-template-columns:18px repeat(2,minmax(0,1fr)) 22px 22px;gap:5px;align-items:center}
+.mcPanel .mcPoint b {font-size:11px;color:var(--muted);font-weight:500}
+.mcPanel .mcPoint label>span {display:none!important}
+.mcPanel .mcNote,.mcNote,.mcPanel .mcMessage {
+  font-size:11.5px;
+  line-height:1.45;
+  color:var(--muted);
+  overflow-wrap:anywhere;
+}
+.mcPanel .mcMessage {font-size:12px;color:#91d8cc;user-select:text}
+.mcPanel .mcMessage:empty {display:none}
+.mcPanel .mcMessage.mcError {color:#ffc081}
+.mcPanel .mcPicture {border-radius:8px;background:#171b20;border:1px solid var(--border);overflow:hidden}
+.mcPanel .mcDiagram {
+  width:100%;
+  max-height:220px;
+  display:block;
+  cursor:crosshair;
+  touch-action:pan-y;
+  font:14px 'Segoe UI',sans-serif;
+}
+.mcDiagram .mcStock {fill:#303d46;stroke:#9cb7bf;stroke-width:1.4}
+.mcDiagram .mcDim {pointer-events:none;stroke:#718995}
+.mcDiagram .mcDim text {stroke:none;fill:#d3dce5;text-anchor:middle}
+.mcDiagram .mcCoord {pointer-events:none;stroke:#e6ac64;stroke-width:1.15}
+.mcDiagram .mcCoord line {stroke-dasharray:3 2}
+.mcDiagram .mcCoord text {fill:#ffd097;stroke:#303d46;stroke-width:3;paint-order:stroke;text-anchor:middle}
+.mcDiagram .mcMark {fill:#67dac54a;stroke:#88decf;stroke-width:1.7}
+.mcDiagram .mcThrough {fill:#13171c;stroke:#9ecdf8}
+.mcDiagram .mcDraft,.mcDiagram .mcPath,.mcDiagram .mcVertex {pointer-events:none}
+.mcDiagram .mcDraft .mcMark,.mcDiagram .mcMark:hover,.mcDiagram .mcPath {fill:#f4ae5744;stroke:#f9ba6e;stroke-width:2}
+.mcDiagram .mcVertex {fill:#f9ba6e}
+.mcDiagram [data-mop],.mcDiagram [data-medge] {cursor:pointer}
+.mcDiagram .mcBand {stroke-width:5.5;stroke-linecap:round}
+.mcDiagram .mcBand .mcPlain {stroke:#6f8694;stroke-dasharray:3 7;stroke-width:3}
+.mcDiagram .mcBand .mcRim {stroke:#15181d;stroke-width:7}
+.mcDiagram .mcBand:hover .mcRim,.mcDiagram .mcChosen .mcRim {stroke:#f2b673;stroke-width:11}
+.mcDiagram .mcTarget {fill:transparent;stroke:transparent;stroke-width:15;pointer-events:all}
+.mcDiagram .mcMark .mcTarget {stroke-width:2}
+.mcDiagram .mcDraft .mcTarget {pointer-events:none}
+.mcDiagram .mcFinish {stroke-width:5}
+@container (max-width:245px) {
+  .mcPanel .mcRow {gap:4px}
+  .mcPanel .mcRow>button {padding-inline:6px}
+  .mcPanel .mcEdgeList button {font-size:11px}
+  .mcPanel .mcSizes>div {align-items:start;gap:2px;flex-wrap:wrap}
+}
