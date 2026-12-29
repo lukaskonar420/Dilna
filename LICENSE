@@ -1,0 +1,57 @@
+DÍLNA
+Licence pro osobní nekomerční použití • verze 1.0
+Personal, non-commercial use only
+
+1. Rozsah
+
+Tato licence se vztahuje pouze na původní kód, dokumentaci, ukázky
+a další vlastní obsah projektu Dílna v rozsahu práv, která je poskytovatel
+licence oprávněn udělit. Odlišně označené součásti a obsah třetích stran
+mají vlastní podmínky podle bodu 5.
+
+2. Co smíte
+
+Jako fyzická osoba získáváte bezplatnou, nevýhradní a nepřevoditelnou
+licenci pro celý svět na dobu trvání majetkových práv. Výhradně pro svou
+osobní nekomerční potřebu smíte projekt stáhnout, číst, rozmnožovat,
+zálohovat, sestavit, spouštět a soukromě upravovat. Stejně smíte používat
+své upravené verze. Můžete si například navrhnout a vyrobit skříň domů.
+V kopiích zachovejte tuto licenci a původní údaje o autorství a licencích.
+
+3. Zákaz komerčního použití
+
+Jakékoli přímé i nepřímé komerční využití původní nebo upravené Dílny
+nebo kterékoli její části pod touto licencí je zakázáno. Zákaz platí
+i tehdy, když za samotný software neúčtujete žádnou cenu.
+
+Program nesmíte používat v podnikání, pro zaměstnavatele, pro klienty
+ani při práci na zakázkách. Nesmíte jej používat k přípravě nabídek,
+kalkulací, návrhů, vizualizací, výkresů ani výrobních dat pro komerční
+účely, a to ani při výrobě nábytku určeného k prodeji. Program ani jeho
+části nesmíte prodávat, pronajímat, poskytovat jako službu ani začlenit
+do komerčního produktu. Omezení platí i pro soukromé úpravy programu.
+
+4. Soukromé úpravy a šíření
+
+Tato licence nepovoluje předávání kopií třetím osobám, další zveřejňování
+ani šíření původní nebo upravené verze, a to ani zdarma. Neuděluje právo
+poskytovat podlicence. Místo kopie můžete sdílet odkaz na původní projekt.
+Práva udělená samostatně podle podmínek hostingové platformy, včetně
+prohlížení a vytváření forků na GitHubu, zůstávají nedotčena.
+
+5. Výjimky a práva třetích stran
+
+Samostatný skript integrations/blender/cycles.py se řídí GNU GPL verze 3
+nebo kterékoli pozdější verze. Její text je v integrations/blender/COPYING.
+Omezení této licence pro Dílnu se na něj nevztahují. Totéž platí pro
+samostatné knihovny, data a jiná díla třetích stran pod jejich vlastními
+licencemi. Přehled najdete v docs/LICENCE.md.
+
+Tato licence neomezuje práva, která podle závazných právních předpisů
+omezit nelze. Nezakládá poskytovateli žádná práva k vašim původním
+návrhům. Použití programu k jejich vytvoření podléhá bodům 2 a 3.
+
+6. Odpovědnost
+
+Program je poskytován bez záruky v rozsahu dovoleném právními předpisy.
+Před výrobou ověřte rozměry, obrábění, kování a výstupy pro své vybavení.

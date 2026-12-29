@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.dilna binary
+*.png binary
+*.jpg binary
+integrations/blender/COPYING -text -whitespace
+docs/licence/*.txt -text -whitespace
+integrations/blender/cycles.py -text -whitespace
